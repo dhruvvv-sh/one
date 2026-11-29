@@ -98,3 +98,21 @@ Run `addpath('modular'); plant_3d_demo` to view the example process and its
 calculated outlet flow rates. Rotate the figure using MATLAB's figure tools.
 The layout and equipment shapes are illustrative. This first view is not yet
 an interactive plant editor; it displays the existing serial demo.
+
+## Interactive plant builder prototype
+
+Run `addpath('modular'); plant_editor`. Choose a component and add it, then
+click and drag it. Select a source and press Connect, select a target and press
+Connect again. Run opens a 3D view and calculates a single serial chain.
+The feed and component parameters are fixed illustrative values in the code;
+editing parameters, saving layouts, and arbitrary branching are not yet supported.
+
+## MATLAB calculation API
+
+`swro_api` accepts JSON text with `feed` and `components` fields and returns
+JSON text containing `ok` and either `result` or `error`. The feed and component
+fields use the same units and definitions as `swro_run`. See
+`modular/test_swro_api.m` for an example request. Run `test_swro_api` after
+adding `modular` to the MATLAB path. This function is the calculation boundary;
+it does not start an HTTP server or provide authentication. Production Server
+or a separately deployed backend is needed to expose it to a web application.
