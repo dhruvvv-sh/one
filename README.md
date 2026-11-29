@@ -91,3 +91,10 @@ and raises pump pressure, while cleaning reduces the fouling index instantly.
 It does not implement the paper's dynamic membrane equations, cleaning downtime,
 variable feed, or plant calibration. Its parameters are not plant measurements;
 use it to explore the software workflow, not to predict plant performance.
+
+## Conceptual 3D view
+
+Run `addpath('modular'); plant_3d_demo` to view the example process and its
+calculated outlet flow rates. Rotate the figure using MATLAB's figure tools.
+The layout and equipment shapes are illustrative. This first view is not yet
+an interactive plant editor; it displays the existing serial demo.
