@@ -59,3 +59,22 @@ The builder asks before replacing an existing model. The audit checks top-level 
 - `membrane/swro_profile.csv` — profile from the standalone membrane example.
 
 Rerunning a step may overwrite its generated output file.
+
+## Modular simulator (first stage)
+
+Run `addpath('modular'); result = run_modular_demo` from the project root.
+Edit the component list in `modular/run_modular_demo.m` to choose and order
+filters, pumps, UF and RO. `swro_run` passes a stream between components and
+returns each outlet, membrane reject streams, power and specific energy.
+Stream units are m3/h, bar, degrees C and mg/L; power is kW. An `erd`
+component can recover energy from the latest membrane reject using `efficiency`
+and `outlet_pressure` fields. The demo reports pump energy before recovery.
+
+This initial engine is a fixed-condition model: filter losses and
+membrane recovery and rejection are prescribed, and it does not yet model
+arbitrary process graphs, fouling, controls, auxiliaries or live plant data. A `parallel` component accepts cell-array `branches` and flow `fractions` that sum to one; its outlets are mixed at the lowest branch pressure. Filter losses with nonzero water flow are returned as reject streams; captured solids with zero water loss are not tracked separately. Energy recovery is an idealized
+power credit; equipment layout and electrical accounting must be checked for
+the plant being modeled. Results require calibration and validation before use
+for engineering decisions.
+
+Run `test_modular` after adding `modular` to the MATLAB path to check the RO balances and energy accounting.
