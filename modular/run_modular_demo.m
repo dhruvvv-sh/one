@@ -1,4 +1,4 @@
-function result = run_modular_demo()
+function [result, feed, components] = run_modular_demo()
 % Demonstrates an editable sequence using the existing baseline parameters.
 root = fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(root,'baseline'));

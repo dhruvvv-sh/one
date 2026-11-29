@@ -78,3 +78,16 @@ the plant being modeled. Results require calibration and validation before use
 for engineering decisions.
 
 Run `test_modular` after adding `modular` to the MATLAB path to check the RO balances and energy accounting.
+
+## Time-based example
+
+Run `addpath('modular'); history = run_dynamic_demo` to simulate 30 days
+and plot product flow, power and specific energy. Edit the options in
+`modular/run_dynamic_demo.m` for fouling rate and cleaning schedule. The table
+records hourly samples and flags cleaning events.
+
+This is an illustrative empirical scenario: fouling reduces fixed RO recovery
+and raises pump pressure, while cleaning reduces the fouling index instantly.
+It does not implement the paper's dynamic membrane equations, cleaning downtime,
+variable feed, or plant calibration. Its parameters are not plant measurements;
+use it to explore the software workflow, not to predict plant performance.
