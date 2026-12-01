@@ -1,5 +1,35 @@
 # SWRO Desalination Model
 
+## Plant direction and sensor data
+
+The local external dataset collection and source details are described in
+[`data/external/README.md`](data/external/README.md). The large source files are
+excluded from Git and need to be restored separately after cloning.
+
+The target process follows intake, screening, filtration, high-pressure RO,
+post-treatment and water supply, with concentrate discharge. The existing
+modular calculation covers parts of this sequence; intake, post-treatment,
+distribution and discharge are not yet detailed process models. The intended
+priority is water production subject to water quality and equipment limits,
+followed by energy use and suggestions for reducing it at comparable production.
+The existing fixed-recovery model cannot determine an optimal operating point.
+
+To inspect a sensor dataset without changing it, run from the project root:
+
+```sh
+python3 data/audit_sensor_data.py /path/to/desalination_sensor_data.csv
+```
+
+The supplied dataset has no timestamps or product-quality measurements, and its
+nonmissing specific-energy values are all 5 kWh/m3. Some complete records do
+not satisfy production = feed flow x recovery. Confirm units, provenance and
+measurement definitions before calibration. Measured power, product quality,
+time-aligned flows and pressures, equipment limits and membrane specifications
+are needed to assess actual savings and feasible operating settings. Potential
+areas to investigate include energy recovery from RO concentrate, pump
+efficiency and pretreatment pressure loss; savings must be measured or modeled
+with appropriate equipment data.
+
 ## Important: where the printed results come from
 
 This archive contains three distinct things:
