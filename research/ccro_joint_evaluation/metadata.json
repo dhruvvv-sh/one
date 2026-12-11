@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "2de24db9a59cc2348ff70f99b4df009d633275a18a031a4d27e0ce2f7319ea8d",
+  "source_sha256": "5f2f237f1b90ab7efd240dfd993558d767a8342c095608492baad1f368569d97",
+  "members_read": 13,
+  "eligible_origins": 2400,
+  "python": "3.13.13",
+  "numpy": "2.4.0",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.0",
+  "fitting_performed": false,
+  "frozen_model_hashes_verified": true
+}

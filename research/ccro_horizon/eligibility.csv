@@ -1,0 +1,17 @@
+horizon,split,common_origin,n
+10,train_eda,False,289
+10,train_eda,True,3012
+10,validation_later_runs,False,134
+10,validation_later_runs,True,1605
+30,train_eda,False,237
+30,train_eda,True,3012
+30,validation_later_runs,False,109
+30,validation_later_runs,True,1605
+60,train_eda,False,159
+60,train_eda,True,3012
+60,validation_later_runs,False,73
+60,validation_later_runs,True,1605
+120,train_eda,False,3
+120,train_eda,True,3012
+120,validation_later_runs,False,2
+120,validation_later_runs,True,1605

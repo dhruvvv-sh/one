@@ -1,0 +1,14 @@
+# Implementation and validation roadmap
+
+Status 11 December 2026. Full development is blocked by unclosed equations and absent target-plant documentation. A bounded, independently verified component may be developed after its governing relation, conditions, inputs and benchmark are documented; this does not validate a unit or plant.
+
+1. **Source reconciliation:** obtain original full text of Lee et al. 2009 and the isobaric ERD source; resolve listed gaps or explicitly select independently sourced alternatives. Deliver traceable equations and reviewable assumptions. Exit: no silent changes to published equations.
+2. **Target configuration/data:** confirm whether NAWI CCRO is a separate ML testbed or the intended RO pilot, obtain its exact configuration, time-aligned equipment metadata and power derivation. Obtain P&ID and sensor data for any full DAF/DMF/UF/RO/ERD pilot. Exit: topology, measurement and parameter registers.
+3. **Specifications:** complete missing unit closures, parameters and IC/BC, specify concentration and power boundaries; perform dimensional, conservation and identifiability checks. Exit: every implemented equation has an applicable source and benchmark.
+4. **Unit verification:** implement self-contained modules with analytic mass/solute balance cases and published or independently computed reference tests. Record code/dependency versions, solver tolerances and uncertainty. Do not fit unexplained data to force agreement.
+5. **Network simulation:** couple branches, pressure boundaries, pumps and ERD recycle; verify split/mix and steady conservation, solve loops and check time-step/tolerance convergence; add hybrid modes only when supported.
+6. **Calibration and validation:** establish held-out operating periods and modes, fit parameters on training data only, quantify uncertainty and compare with independent flow, quality and power measurements, including transient behavior.
+7. **Parallel ML research:** audit datasets and horizons; use chronologically ordered or run-grouped partitions, past-only features, train-only transformations and held-out testing. Model separately measured or clearly labeled estimated power targets and production. Record negative/invalid signals, mode and latency. Report regime-specific errors and simple baselines; optimize only after control coverage, constraints and causal limitations are understood.
+8. **Integration:** compare and combine physics and ML predictions with provenance, uncertainty, quality flags and out-of-distribution handling. Investigate bounded offline optimization only with validated models, equipment constraints and measured outcomes. Live operation and optional 3D are later decisions.
+
+Deliverables and experiment logs must include objective, methodology, input versions, configuration, metrics, observations, limitations and uncertainty. No experiments or performance results have been produced in this phase.

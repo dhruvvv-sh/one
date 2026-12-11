@@ -1,0 +1,18 @@
+{
+ "description": "Dataset2 preapproved single-pump train and later-family validation; joint perturbation files sealed",
+ "seed": 42,
+ "grid_seconds": 5,
+ "horizon_seconds": 30,
+ "maximum_target_lateness_seconds": 1,
+ "gap_threshold_seconds": 2,
+ "minimum_permeate_meter_lpm": 0.5,
+ "features_at_origin": ["target_at_origin", "feed_pressure_psi", "reject_conductivity_mScm", "feed_temperature_C", "feed_command_pct", "recycle_command_pct", "valve_recirculate"],
+ "folds": "chronological expanding folds based on whole training files: earliest 5 files then blocks 3,3,2; no test/validation files",
+ "ridge_alphas": [0.1, 1.0, 10.0, 100.0],
+ "random_forest": {"n_estimators": 150, "min_samples_leaf": 5, "max_features": 1.0, "random_state": 42, "n_jobs": 1},
+ "gradient_boosting": {"learning_rate": 0.05, "max_iter": 150, "max_leaf_nodes": 15, "l2_regularization": 1.0, "min_samples_leaf": 20, "early_stopping": false, "random_state": 42},
+ "weighting": "each source run contributes equal sum of weights to each model fit, normalized to mean weight 1",
+ "training_masks": "common valid current and future targets across all three variables, complete origin features, known valve, valid 30-31 s outcome in same continuous segment; no clipping or target imputation",
+ "sensor_range": "primary flow scores target >=0.5 L/min; below-range reported separately, no outcome-based sample selection before fitting",
+ "validation": "13 train, 6 validation; all target models share identical eligible origins; per-run, phase and transition scores, no claims of independent experiments"
+}

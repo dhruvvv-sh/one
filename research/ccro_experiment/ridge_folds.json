@@ -1,0 +1,52 @@
+[
+  {
+    "train": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/2_HP_13.25_CP_51.85_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/3_HP_14.75_CP_52.75_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/4_HP_10.25_CP_53.65_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/5_HP_19.25_CP_49.15_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/6_HP_17.75_CP_50.95_HPwave.csv"
+    ],
+    "validation": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/7_HP_7.25_CP_54.55_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/1_HP_12_CP_50_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/2_HP_13.25_CP_51.85_CPwave.csv"
+    ]
+  },
+  {
+    "train": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/2_HP_13.25_CP_51.85_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/3_HP_14.75_CP_52.75_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/4_HP_10.25_CP_53.65_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/5_HP_19.25_CP_49.15_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/6_HP_17.75_CP_50.95_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/7_HP_7.25_CP_54.55_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/1_HP_12_CP_50_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/2_HP_13.25_CP_51.85_CPwave.csv"
+    ],
+    "validation": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/3_HP_14.75_CP_52.75_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/4_HP_10.25_CP_53.65_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/5_HP_19.25_CP_49.15_CPwave.csv"
+    ]
+  },
+  {
+    "train": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/2_HP_13.25_CP_51.85_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/3_HP_14.75_CP_52.75_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/4_HP_10.25_CP_53.65_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/5_HP_19.25_CP_49.15_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/6_HP_17.75_CP_50.95_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/7_HP_7.25_CP_54.55_HPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/1_HP_12_CP_50_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/2_HP_13.25_CP_51.85_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/3_HP_14.75_CP_52.75_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/4_HP_10.25_CP_53.65_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/5_HP_19.25_CP_49.15_CPwave.csv"
+    ],
+    "validation": [
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/6_HP_17.75_CP_50.95_CPwave.csv",
+      "Dataset2_2021_06_OpenLoopExperiments/Subset1-2_OpenLoopExperiments_FlowRatePerturbation_Recirculation/8_HP_11.75_CP_46.45_CPwave.csv"
+    ]
+  }
+]

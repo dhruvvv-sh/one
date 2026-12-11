@@ -1,0 +1,8 @@
+archive,sha256,entries,csv,other
+Dataset1_2021_06_ConventionalOperation.zip,80136a1eac595f46c453c0b924b6e156e34da27c596cea75246f24e209e76e0b,2,1,"{"".txt"": 1}"
+Dataset2_2021_06_OpenLoopExperiments.zip,5f2f237f1b90ab7efd240dfd993558d767a8342c095608492baad1f368569d97,36,35,"{"".txt"": 1}"
+Dataset3_2021_08_ESC Experiments.zip,e574ec3acc2032e68cb2323217abd8368a112a21cda693a287ad7c5b2bd67b50,590,587,"{"".ipynb"": 1, "".txt"": 1, "".docx"": 1}"
+Dataset4_2021_08_OpenLoopExperiments.zip,2d2906bdfd93019ceb1fa4ff495ff428acd47209e2a2f634b27ba08bd792057d,41,39,"{"".txt"": 2}"
+Dataset5_2021_09_ModelPredictiveControl.zip,303715b1e4c0ea7928dceabe3f360ac49e383ab34a8772086c78d4869cce632e,100,98,"{"".pckl"": 1, "".txt"": 1}"
+Dataset6_20221_10_BayesianOptimization.zip,0219be81f2f5df2b743232ba9893fac8c796f61b56245c25a41fa1dd89379593,160,159,"{"".txt"": 1}"
+Global_MetaData.zip,a388adf748ba8e77c1fb3df6439612e68470304958b88536e54dbc52c3ee2e52,10,0,"{"".xlsx"": 1, "".pdf"": 8, "".txt"": 1}"

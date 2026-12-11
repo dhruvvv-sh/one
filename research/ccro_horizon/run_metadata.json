@@ -1,0 +1,22 @@
+{
+  "horizons": [
+    10,
+    30,
+    60,
+    120
+  ],
+  "source_sha256": "5f2f237f1b90ab7efd240dfd993558d767a8342c095608492baad1f368569d97",
+  "methodology_sha256": "99511ca611fba51028c6d3319b7130b546602c0f31ee67eba063bf83a7d09c19",
+  "python": "3.13.13",
+  "pandas": "3.1.2",
+  "numpy": "2.4.0",
+  "scikit_learn": "1.9.0",
+  "sealed_files_read": 0,
+  "initial_30s_ridge_penalties": {
+    "flow": 10.0,
+    "feed_power": 1.0,
+    "recycle_power": 0.1
+  },
+  "lag_s": 5,
+  "ridge_alpha_source": "previous training-only 30s grouped CV; no new folds"
+}

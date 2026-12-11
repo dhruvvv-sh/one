@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "d6257cef565bdf56d73832f5a26cc8831876a6c9f599b4c506dafa66de9abe88",
+  "source_sha256": "5f2f237f1b90ab7efd240dfd993558d767a8342c095608492baad1f368569d97",
+  "python": "3.13.13",
+  "numpy": "2.4.0",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.0",
+  "matplotlib": "3.11.0",
+  "training_origins": 3262,
+  "validation_origins": 1721,
+  "chosen_ridge_alpha": {
+    "flow": 10.0,
+    "feed_power": 1.0,
+    "recycle_power": 0.1
+  },
+  "sealed_joint_files_read": 0,
+  "eligible_origin_rule": "common to all targets and models"
+}

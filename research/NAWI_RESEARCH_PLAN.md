@@ -88,3 +88,11 @@ head-to-head trials. Compare matched conditions only after checking feed,
 recovery, equipment, time and measurement boundaries. Run/sequence IDs may
 not be statistically independent when controller state carries across files.
 This is a README-level review, not a completed measurement or quality audit.
+
+## Independent fluctuating-operation dataset
+
+The TU Delft archive in `data/external/tu_delft/` offers a candidate external
+test of dynamic RO response at seawater-like salinity. Its laboratory unit,
+membranes, feed, control and measurement definitions differ from the NAWI CCRO
+pilot. Cross-dataset transfer is a research question, not established validation;
+first verify provenance, reuse terms, channels and experiment segmentation.

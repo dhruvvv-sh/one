@@ -1,0 +1,6 @@
+{
+  "train_files": 13,
+  "validation_files": 6,
+  "cross_split_overlap_pairs": [],
+  "limitations": "Full-row exact hashes and whole-second naive clock intervals cannot detect controller carryover, reordered or transformed duplicates, clock offsets, shared feed or membrane state. No controller internal history is available in these files."
+}

@@ -45,3 +45,19 @@ python3 data/audit_sensor_data.py data/external/kaggle/desalination_sensor_data.
 
 These files are research inputs; the existing MATLAB simulations do not yet load
 or calibrate themselves from them.
+
+## TU Delft fluctuating-operation RO data
+
+Place the original `data.zip` in `tu_delft/`. The user-provided [4TU dataset
+page](https://data.4tu.nl/datasets/d42d834b-e84b-41ce-976c-d5cc5c9ccb63)
+was inaccessible during review, so archive identity and dataset reuse terms
+remain to be independently verified. The associated [thesis record](https://repository.tudelft.nl/record/uuid%3Aefdb76ac-3021-4136-9587-c5230a390c99)
+describes a small RO experiment with artificial seawater and wind-driven pump
+fluctuations. The thesis record lists restrictions on redistribution of its
+text; do not assume those terms describe the data archive's license.
+
+The archive includes DASYLab `.ASC` recordings, MATLAB plotting scripts and
+other files. A sampled recording has time, conductivity, pressure, flow and
+voltage columns. The plotting script labels the voltage channels as pump speed
+signals; do not treat them as electrical power without further evidence. Check
+channel definitions, units, recording validity and test conditions for each run.

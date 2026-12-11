@@ -1,0 +1,15 @@
+# CCRO research findings
+
+11 December 2026. Dataset-2 EDA on 13 designated training files identifies valve-state differences, substantial time dependence, between-run variation, sensor-range limitations at low permeate flow and potentially strong recorded command/power associations. Quantification, plots and source scope appear in [EDA report](CCRO_EDA_REPORT.md). These findings describe logged signals, not causal relationships, a model result, or verified electrical energy.
+
+The malformed no-perturbation CSV has a plausible missing header, but its exact schema and subsecond runtime cannot be verified; it remains excluded. Approximate power conversion and meter boundary are unresolved. Separate forecast quality by valve state, target sensor range and sequence, and use held-out trajectories with documented controller dependence. Performance on six held-out trajectories is reported below; performance on unseen plants or conditions remains unknown. Candidate approach and metrics are recorded in [baseline plan](CCRO_BASELINE_MODELS.md) and [validation protocol](CCRO_VALIDATION_REPORT.md).
+
+Approval for this bounded experiment was received before fitting. The flow-meter calibration, accurate power metering, VFD speed feedback, full phase/valve semantics, and independent campaigns would strengthen scientific validity. Findings cannot be generalized to a full seawater desalination plant.
+
+## Results of the approved bounded experiment
+
+On the six later single-pump trajectories, persistence achieved MAE 0.1386 L/min for in-range flow, 0.0576 kW for the feed-pump channel, and 0.1333 kW for the recycle-pump channel. Each fitted model had higher MAE on those respective strata, although several reduced RMSE; see [validation report](CCRO_VALIDATION_REPORT.md) for all results and below-range scores. Endpoint valve transitions have much larger errors. This does not establish predictive reliability, causation, or generalization outside these regimes; no acceptance threshold, independent skid, documented power-calibration chain or sealed regime-shift test is available. Shared sensor histories and controller feedback allow models to exploit correlations. Informative features in a physical or causal sense are not established.
+
+## Horizon and operating-regime follow-up
+
+Across common origins persistence has lowest in-range flow MAE at all four tested horizons; the fitted random forest and gradient boosting achieve lower recorded-pump-channel MAE at some 60 and 120 s horizons on the same six validation trajectories. Forecast errors are non-monotonic and may reflect the intentionally perturbed operating conditions; generalization and significance are unestablished. Power-channel transition windows show consistently larger persistence errors within all six files at 30 s, but flow transition evidence is limited by only ten in-range windows and unverified phase labels. Details, residual tails and feature-ablation limitations appear in the [horizon/regime report](FORECAST_HORIZON_OPERATING_REGIME_ANALYSIS.md). Joint-pump data remain sealed, and no optimization was conducted.

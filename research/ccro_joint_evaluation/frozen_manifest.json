@@ -1,0 +1,16 @@
+{
+  "research/CCRO_PHYSICS_INFORMED_MODELLING.md": "2de24db9a59cc2348ff70f99b4df009d633275a18a031a4d27e0ce2f7319ea8d",
+  "research/ccro_experiment/protocol.json": "d6257cef565bdf56d73832f5a26cc8831876a6c9f599b4c506dafa66de9abe88",
+  "research/ccro_experiment/feed_power_gradient_boosting.joblib": "ddea9d3c3a4a37c4f7cd59954c751434804a521acc6f6b44d42796433e635041",
+  "research/ccro_experiment/feed_power_linear.joblib": "e35160f51902354b38764be2c70fecfe0fbb071b72bc63ed3a31a09a181a347d",
+  "research/ccro_experiment/feed_power_random_forest.joblib": "fa94ad6807e8bd33c8b2ebd9564d5821a138b6ba49aaf13be07a82cf23d94679",
+  "research/ccro_experiment/feed_power_ridge.joblib": "15033de9a599c94f4ba06bc6a4aafe79dc93ceafcc7beacc61c254d958302b91",
+  "research/ccro_experiment/flow_gradient_boosting.joblib": "1dcff84b9264ada7a71ffec9fff159d465f52235b7f84d126733e3f51f94b044",
+  "research/ccro_experiment/flow_linear.joblib": "aadd53168c3de7259581dc1fede875a278589e21b9bba3139260c511cd2cfd88",
+  "research/ccro_experiment/flow_random_forest.joblib": "028cac571fc0a20bbd61a31918cfbd17ac7aa34dc582999051507e16bf129d97",
+  "research/ccro_experiment/flow_ridge.joblib": "f2b470f4c9a0eeaa7f4511c7afc74b21975fa3e7834efe8b548c5c4e35fdd05d",
+  "research/ccro_experiment/recycle_power_gradient_boosting.joblib": "ca18fff5760a6696782b1b1c0cfa70e1e40949719f7f54df403752750ea8ece4",
+  "research/ccro_experiment/recycle_power_linear.joblib": "33eede68ad45439878b182d06bf6d1ca5a696e8d807a6ec874826845354dd25f",
+  "research/ccro_experiment/recycle_power_random_forest.joblib": "8e7f494b9d08cb7f2d427b59c334d1ca8b1eab0492d569b5b8f37d24f4c9203c",
+  "research/ccro_experiment/recycle_power_ridge.joblib": "f90b94c8b95e991db1a3af64105b5bd0329c4ecc24d896840669996f4383f2ad"
+}
