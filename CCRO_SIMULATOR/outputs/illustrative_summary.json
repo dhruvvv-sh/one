@@ -1,0 +1,11 @@
+{
+  "scenario": "illustrative; not plant measurements or calibration",
+  "final_volume_m3": 0.1,
+  "final_concentration_kg_m3": 1.049700257399652,
+  "cumulative_permeate_m3": 0.02100000000000001,
+  "max_abs_water_balance_residual_m3": 1.5612511283791264e-17,
+  "max_abs_salt_balance_residual_kg": 3.9898639947466563e-17,
+  "python": "3.13.13",
+  "numpy": "2.4.0",
+  "scipy": "1.18.0"
+}

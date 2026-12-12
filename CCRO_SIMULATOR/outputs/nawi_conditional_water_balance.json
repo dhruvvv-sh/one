@@ -1,0 +1,25 @@
+{
+  "dataset": "NAWI Dataset 2 previously used training trajectory",
+  "archive": "data/external/nawi/Dataset2_2021_06_OpenLoopExperiments.zip",
+  "member": "Dataset2_2021_06_OpenLoopExperiments/Subset1-1_OpenLoopExperiments_FlowRatePerturbation_Feed/2_HP_13.25_CP_51.85_HPwave.csv",
+  "member_sha256": "a226f7d52e18ce93f6c9ffeff327b5560bbe255b11abd991c4ceb545f3c8fc58",
+  "selection": "longest continuous RECIRCULATE-labelled segment, runtime steps (0,2] s; all finite feed and permeate values",
+  "assumptions": [
+    "logged valve label is treated as filtration proxy only",
+    "discharge hypothetically zero",
+    "logged feed and permeate channels are external-boundary flows",
+    "linearly interpolate measured samples within segment"
+  ],
+  "rows": 2532,
+  "duration_s": 1269.2592,
+  "feed_below_range_rows": 2532,
+  "permeate_below_range_rows": 53,
+  "median_feed_minus_permeate_L_min": 0.01399999999999979,
+  "conditional_delta_volume_m3": 0.0013816899899999993,
+  "missing": [
+    "measured loop volume trajectory",
+    "measured external discharge and verified routing",
+    "concentration calibration and salt boundary data"
+  ],
+  "interpretation": "Conditional data-forced balance diagnostic, not measured volume, calibration, model validation or plant prediction."
+}

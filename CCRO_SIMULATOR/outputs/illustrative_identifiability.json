@@ -1,0 +1,67 @@
+{
+  "status": "synthetic sensitivity illustration; not an experimental estimate or evidence of real-world practical identifiability",
+  "hypothetical_parameter_order": [
+    "area_m2",
+    "water_permeance_m_per_pa_s",
+    "osmotic_coefficient_pa_m3_per_kg",
+    "mass_transfer_coefficient_m_s"
+  ],
+  "hypothetical_parameter_values": [
+    2.0,
+    1e-11,
+    80000.0,
+    5e-05
+  ],
+  "conditions_pressure_pa_concentration_kg_m3": [
+    [
+      500000.0,
+      0.5
+    ],
+    [
+      500000.0,
+      1.0
+    ],
+    [
+      500000.0,
+      2.0
+    ],
+    [
+      1000000.0,
+      0.5
+    ],
+    [
+      1000000.0,
+      1.0
+    ],
+    [
+      1000000.0,
+      2.0
+    ],
+    [
+      1500000.0,
+      0.5
+    ],
+    [
+      1500000.0,
+      1.0
+    ],
+    [
+      1500000.0,
+      2.0
+    ]
+  ],
+  "log_sensitivity_singular_values": [
+    4.225304505891165,
+    0.4061686283872025,
+    0.03313182139935187,
+    7.011436504646908e-11
+  ],
+  "difference_step_log": 1e-05,
+  "unitless_null_direction_area_permeance_mass_transfer": [
+    1.0,
+    -1.0,
+    0.0,
+    -1.0
+  ],
+  "jacobian_times_null_direction_norm": 1.9860288121189932e-10
+}

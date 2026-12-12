@@ -1,0 +1,12 @@
+{
+  "rows": 51114,
+  "feed_in_stated_range": 56,
+  "permeate_in_stated_range": 43410,
+  "both_in_stated_range": 4,
+  "recirculate_and_both_in_stated_range": 0,
+  "reject_pressure_finite": 0,
+  "feed_pressure_finite": 51114,
+  "files": 13,
+  "source_sha256": "5f2f237f1b90ab7efd240dfd993558d767a8342c095608492baad1f368569d97",
+  "caveat": "Range screen, not calibration/verified physical state; full model requires missing concentration, volume, discharge, TMP and calibration."
+}

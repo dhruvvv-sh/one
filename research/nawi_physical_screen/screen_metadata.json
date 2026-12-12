@@ -1,0 +1,22 @@
+{
+  "archives": {
+    "Dataset1_2021_06_ConventionalOperation.zip": "80136a1eac595f46c453c0b924b6e156e34da27c596cea75246f24e209e76e0b",
+    "Dataset3_2021_08_ESC Experiments.zip": "e574ec3acc2032e68cb2323217abd8368a112a21cda693a287ad7c5b2bd67b50",
+    "Dataset4_2021_08_OpenLoopExperiments.zip": "2d2906bdfd93019ceb1fa4ff495ff428acd47209e2a2f634b27ba08bd792057d",
+    "Dataset5_2021_09_ModelPredictiveControl.zip": "303715b1e4c0ea7928dceabe3f360ac49e383ab34a8772086c78d4869cce632e",
+    "Dataset6_20221_10_BayesianOptimization.zip": "0219be81f2f5df2b743232ba9893fac8c796f61b56245c25a41fa1dd89379593"
+  },
+  "files": 884,
+  "status_counts": {
+    "ok": 881,
+    "empty": 3
+  },
+  "errors": [],
+  "segment_definition": "5 s exploratory and 60 s sustained screens; consecutive qualifying rows; runtime increments >0 and <=2 s",
+  "sensor_ranges_conditional": "feed 3.78\u201337.8 L/min; permeate 0.5\u201315 L/min; reject conductivity 0\u201350 mS/cm; permeate conductivity 10\u20132000 uS/cm",
+  "state_proxy": "logged Experiment or CCD-RO Operation spelling only, unverified physical mode; may include non-steady behaviour",
+  "joint_cohort_accessed": false,
+  "python": "3.13.13",
+  "numpy": "2.4.0",
+  "pandas": "3.1.2"
+}

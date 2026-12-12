@@ -1,0 +1,23 @@
+{
+  "classification": "illustrative; parameters and imposed pressure hypothetical; no calibration",
+  "initial_volume_m3": 0.1,
+  "initial_concentration_kg_m3": 1.0,
+  "area_m2": 2.0,
+  "water_permeance_m_per_pa_s": 1e-11,
+  "osmotic_coefficient_pa_m3_per_kg": 80000.0,
+  "mass_transfer_coefficient_m_s": 5e-05,
+  "pressure_first_pa": 500000.0,
+  "pressure_second_pa": 1000000.0,
+  "duration_each_s": 900,
+  "initial_permeate_m3_s": 8.262190291342723e-06,
+  "post_step_permeate_m3_s": 1.792975050499746e-05,
+  "final_permeate_m3_s": 1.7513431674114856e-05,
+  "final_volume_m3": 0.07666187777046247,
+  "final_concentration_kg_m3": 1.3044293057811012,
+  "cumulative_permeate_m3": 0.023338122229537468,
+  "max_water_residual_m3": 6.245004513516506e-17,
+  "max_salt_residual_kg": 0.0,
+  "python": "3.13.13",
+  "numpy": "2.4.0",
+  "scipy": "1.18.0"
+}

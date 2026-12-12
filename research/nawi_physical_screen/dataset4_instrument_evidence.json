@@ -1,0 +1,18 @@
+{
+  "scope": "Retrospective Dataset 4 candidate; instrument applicability to this run is unconfirmed",
+  "run": "Dataset4_2021_08_OpenLoopExperiments/Set Point Step Change Experiment/Step Change 2/Dataset10.csv",
+  "segment_csv_data_rows_1based_inclusive": [1096, 14011],
+  "nominal_date": "2021-08-26",
+  "member_sha256": "e7bbcf2037a1a61de2432241024cf6d692064d843f036253449839e243172282",
+  "metadata_source": "data/external/nawi/Global_MetaData.zip::Global_MetaData/Actuator_Sensor_Metadata/Actuator_Sensor_Metadata.xlsx::ActuatorsAndSensors",
+  "instruments": [
+    {"csv_field": "Feed Flow (L/min)", "workbook_row": 5, "documented_instrument": "Great Plains G2 stainless 1/2-inch NPT turbine", "stated_range_L_per_min": [3.78, 37.8], "installation": "Winter 2021", "removal": "N/A", "candidate_range_L_per_min": [1.076859, 2.358541], "status": "All candidate observations below listed lower limit; run-specific identity, calibration and channel mapping unverified."},
+    {"csv_field": "Permeate Flow (L/min)", "workbook_row": 6, "documented_instrument": "JLC 800 series model 824", "stated_range_L_per_min": [0.5, 15.0], "candidate_range_L_per_min": [1.17356, 2.510689], "status": "Values within stated range; run-specific identity, calibration and channel mapping unverified."},
+    {"csv_field": "Feed Conductivity (mS/cm)", "workbook_row": 2, "documented_instrument": "Sensorex TCSMA toroidal transmitter", "removal": "Spring 2021", "status": "Values exist in August candidate despite recorded removal; replacement or mapping unknown. Do not assume the sensor was still installed or the channel is invalid."},
+    {"csv_field": "Reject Conductivity (mS/cm)", "workbook_row": 4, "documented_instrument": "ASTi AST41-1.0-HT-1000-10-TL-JB", "installation": "2021-05-01", "status": "Published related system names AST60; configuration and conductivity-to-salt-concentration calibration unverified."},
+    {"csv_field": "Feed Pressure (psi)", "workbook_row": 12, "documented_instrument": "Ashcroft K1 5M02 15 2000#", "status": "Influent location in workbook; exact tap, reference and calibration for run unverified; not verified transmembrane pressure."},
+    {"csv_field": "Reject Pressure (psi)", "workbook_row": null, "documented_instrument": null, "status": "No corresponding instrument identified in workbook; all 12916 candidate readings are zero and must not be interpreted as verified downstream pressure."}
+  ],
+  "pump_configuration_evidence": {"workbook_rows": [8, 9], "D10_removal": "2021-05-27", "D03_installation": "2021-05-27", "status": "Records describe pump replacement, not feed flow meter replacement; actual August configuration unverified."},
+  "limitations": ["No individual calibration certificate or instrument serial number found", "No detailed P&ID, channel wiring, or dataset-specific instrument change log located", "Candidate was selected retrospectively; no independent validation", "Dataset 2 joint-pump files not reopened"]
+}

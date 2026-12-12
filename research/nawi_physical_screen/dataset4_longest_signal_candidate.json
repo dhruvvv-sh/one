@@ -1,0 +1,63 @@
+{
+  "archive": "Dataset4_2021_08_OpenLoopExperiments.zip",
+  "member": "Dataset4_2021_08_OpenLoopExperiments/Set Point Step Change Experiment/Step Change 2/Dataset10.csv",
+  "member_sha256": "e7bbcf2037a1a61de2432241024cf6d692064d843f036253449839e243172282",
+  "selection": "longest Dataset 4 permeate_proxy_candidate segment >=60 s, sorted by duration then filename; retrospective quality screen",
+  "first_csv_data_row_1based": 1096,
+  "last_csv_data_row_1based": 14011,
+  "duration_s": 5605.750800000002,
+  "state_values": {
+    "Experiment": 12916
+  },
+  "statistics": {
+    "Feed Flow (L/min)": {
+      "n_valid": 12916,
+      "min": 1.076859,
+      "median": 1.753761,
+      "max": 2.358541
+    },
+    "Permeate Flow (L/min)": {
+      "n_valid": 12916,
+      "min": 1.17356,
+      "median": 1.7718075,
+      "max": 2.510689
+    },
+    "Feed Pressure (psi)": {
+      "n_valid": 12916,
+      "min": 162.173022,
+      "median": 223.78738950000002,
+      "max": 361.185591
+    },
+    "Reject Pressure (psi)": {
+      "n_valid": 12916,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.0
+    },
+    "Reject Conductivity (mS/cm)": {
+      "n_valid": 12916,
+      "min": 7.264046,
+      "median": 17.243012,
+      "max": 25.03747
+    },
+    "Permeate Conductivity (uS/cm)": {
+      "n_valid": 12916,
+      "min": 165.942029,
+      "median": 521.7898175,
+      "max": 680.682103
+    },
+    "Feed Conductivity (mS/cm)": {
+      "n_valid": 12916,
+      "min": 17.230521,
+      "median": 17.434981,
+      "max": 17.66865
+    },
+    "Feed Temperature (C)": {
+      "n_valid": 12916,
+      "min": 22.417525,
+      "median": 22.741142,
+      "max": 23.371116
+    }
+  },
+  "caveat": "Exploratory signal candidate; feed flow calibration/range, membrane delta pressure, absolute concentration, valve/flow routing and inventory remain unverified; not a calibration or independent holdout."
+}

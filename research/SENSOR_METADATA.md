@@ -34,3 +34,7 @@ The global metadata workbook lists two influent pump configurations: Hydra-Cell 
 [1] K. Villez *et al.*, “NAWI Seedling Project: Foundational Control Methods for Water Treatment Systems—Online Actuator and Sensor Data,” ORNL, dataset and `Global_MetaData.zip`, [doi:10.7481/1963162](https://doi.org/10.7481/1963162). Workbook and included manuals; individual sensor calibration certificates not supplied.
 
 [2] D. Chowdhury *et al.*, “Autonomous online optimization of a closed-circuit reverse osmosis system,” *Water Research X*, vol. 26, Art. no. 100279, 2025, [doi:10.1016/j.wroa.2024.100279](https://doi.org/10.1016/j.wroa.2024.100279).
+
+## Dataset 4 date-specific reconciliation
+
+The [Dataset 4 instrument evidence review](NAWI_DATASET4_INSTRUMENT_EVIDENCE.md) resolves the pump dates in the global workbook: the D10 pump is listed as removed and the D03 pump installed on 27 May 2021; the entry concerns pumps, not flow-meter replacement. The listed Sensorex feed/influent-or-discharge conductivity device has a spring 2021 removal date, while the August Dataset 4 candidate retains a populated feed-conductivity column. The device or acquisition path behind that column is unknown; neither continuity of the old instrument nor invalidity of the data has been established. The G2 feed-meter range is supported by a manufacturer family data sheet, but an individual instrument and calibration have not been verified.
