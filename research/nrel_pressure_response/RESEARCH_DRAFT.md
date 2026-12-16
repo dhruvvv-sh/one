@@ -14,7 +14,7 @@ Reverse-osmosis (RO) systems exposed to changing pressure require forecasts that
 
 Reverse osmosis is commonly operated under controlled conditions, but integration with variable energy sources can introduce changes in feed pressure and flow. Forecasts of permeate production may be useful when assessing how such systems respond. However, a model that performs well under one operating pattern may be less reliable when the pressure pattern changes.
 
-Sitterley, Binger and Jenne used this experimental source to compare constant and pressure-dependent membrane-transport parameters under steady and ramped operation [1]. The present draft studies a different but related question: whether short-horizon statistical forecasts trained on pressure ramps retain accuracy under other pressure profiles. Prior RO work has also considered time-series prediction of differential pressure [2] and time-aware forecasting and operating-regime validation [3]. Therefore, neither RO forecasting nor evaluation under changing conditions should be presented as novel by itself.
+Sitterley, Binger and Jenne used this experimental source to compare constant and pressure-dependent membrane-transport parameters under steady and ramped operation [1]. The present draft studies a different but related question: whether short-horizon statistical forecasts trained on pressure ramps retain accuracy under other pressure profiles. Prior RO work has also considered time-series prediction of differential pressure [2] and time-aware forecasting and operating-regime validation [3]. Li [5] used the same NREL dataset to study a physics-guided memory model across sinusoidal, ramp and wave-profile conditions, using contemporaneous sensor-conditioned flux prediction rather than the origin-only forward forecast considered here. This substantial overlap limits any novelty claim. Therefore, neither RO forecasting nor evaluation under changing conditions should be presented as novel by itself.
 
 The research question is: **How do data-driven permeate-flow forecasts and the value of recent sensor history change when forecasts trained on pressure ramps are evaluated across different pressure patterns?** We examine persistence, linear and tree-based models, and a known-period baseline where applicable. The results are intended to identify patterns for further validation, not to establish causal relationships.
 
@@ -40,7 +40,7 @@ The first suitable target measurement within 0.26 seconds after the requested ho
 
 ### 3.2 Models and baselines
 
-Persistence predicts that the current permeate flow remains unchanged. Ridge regression, random forest and histogram gradient boosting were trained for each forecast horizon. Training used the 100- and 200-psi ramp-amplitude files with equal total weight per file. Model configurations and software details are recorded with the analysis scripts.
+Persistence predicts that the current permeate flow remains unchanged. Ridge regression, random forest and histogram gradient boosting were trained for each forecast horizon. Training used the 100- and 200-psi ramp-amplitude files with equal total weight per file. Ridge uses alpha 10 with training-fitted standardization; random forest uses 100 trees with minimum leaf size 5; histogram gradient boosting uses 150 iterations, 15 maximum leaves and minimum leaf size 20. Tree random seeds are 42. These were fixed exploratory baseline settings, not exhaustively tuned. Ridge and random forest wave results were added after wave scoring and are post-hoc; only persistence and boosting were included in the frozen wave protocol. Model configurations and software details are recorded with the analysis scripts.
 
 For the sinusoidal experiments, a periodic baseline used the flow recorded approximately one known cycle before the target time, provided that observation was available at the forecast origin. This baseline uses the programmed experiment period, which may not be known for a real plant. Its comparisons were restricted to the same origins as the competing forecasts.
 
@@ -96,6 +96,8 @@ In the two wave-profile files, adding pressure history increased gradient-boosti
 | Sea state 6 | 60 s | 857 | 0.491 | 0.574 | 0.734 | 0.581 |
 | Sea state 4 | 60 s | 937 | 0.647 | 0.978 | 1.404 | 1.135 |
 
+**Supplementary model comparison.** Ridge and random forest were evaluated on the same wave points after the frozen wave results were known. For current-only inputs at 60 seconds, Ridge and forest MAEs were 0.644 and 0.615 L/min for sea state 6, and 1.633 and 0.986 L/min for sea state 4; persistence was lower in both files. These results are post-hoc and do not revise the frozen protocol. Complete per-file model scores and error distributions are in the revision supplement.
+
 ![Wave forecast comparison](paper_figures/wave_comparison.png)
 
 **Figure 5.** MAE for each wave-profile file. Gradient-boosting variants were trained on the same ramp-amplitude files; persistence carries the current permeate reading forward. Bars do not show uncertainty and the profiles are not independent plants.
@@ -114,7 +116,7 @@ The sinusoidal result highlights the importance of simple baselines. When the pe
 
 ### Limitations
 
-This is a single-apparatus analysis with synthetic feed and unknown chronology between experiment groups. The wave and ramp profiles may share experimental history. Forecast windows overlap; large observation counts do not imply an equivalent number of independent experiments. Measurement timing, sensor accuracy and data lineage require further verification. The training ramp pressures do not cover every pressure observed in the held-out profiles. Results for the ramp and sinusoidal files were examined repeatedly, and post-hoc analyses are not confirmatory. The wave evaluation was pre-specified but contains only two same-apparatus profiles. No confidence intervals or independent plant validation are claimed.
+This is a single-apparatus analysis with synthetic feed and unknown chronology between experiment groups. The wave and ramp profiles may share experimental history. Forecast windows overlap; large observation counts do not imply an equivalent number of independent experiments. Measurement timing, sensor accuracy and data lineage require further verification. The training ramp pressures do not cover every pressure observed in the held-out profiles. Results for the ramp and sinusoidal files were examined repeatedly, and post-hoc analyses are not confirmatory. The wave evaluation was pre-specified but contains only two same-apparatus profiles. Conditional within-file moving-block sensitivity intervals for the paired boosting MAE difference are supplied in the revision supplement. They hold trained models fixed and do not measure training, between-experiment or plant-to-plant uncertainty; they are not prospective prediction intervals. No population-level confidence interval or independent plant validation is claimed.
 
 ## 6. Conclusions and future work
 
@@ -130,10 +132,12 @@ The original source data are available via the Marine and Hydrokinetic Data Repo
 - Separate history and matched periodic comparisons: `separate_history.py`, `history_paired_evaluation.py`
 - Wave protocol and analysis: `WAVE_EVALUATION_PROTOCOL.md`, `wave_evaluation.py`
 - Event and post-hoc diagnostics: `events_periodic.py`, `event_traces.py`, `wave_diagnostics.py`
+- Model comparisons, uncertainty and provenance: `REVISION_SUPPLEMENT.md`, `wave_supplementary_models.py`, `robustness_analysis.py`
 
 ## References
 
 1. Sitterley KA, Binger Z, Jenne DS. Comparing constant and transient membrane transport parameters for use in wave desalination models. *Membranes*. 2025;15:243. [https://doi.org/10.3390/membranes15080243](https://doi.org/10.3390/membranes15080243).
 2. Pham TS, Do T-H, Do P. Temporal convolutional network-based approach for forecasting fluctuations differential pressure in reverse osmosis systems. *Annual Conference of the PHM Society*. 2024;16(1). [https://doi.org/10.36001/phmconf.2024.v16i1.4144](https://doi.org/10.36001/phmconf.2024.v16i1.4144).
-3. Drift-aware digital-twin readiness for two-stage reverse osmosis: plant-scale time-aware machine learning and operating-regime validation. *Membranes*. 2026;16:328. [https://www.mdpi.com/2077-0375/16/10/328](https://www.mdpi.com/2077-0375/16/10/328). **[Verify author list and bibliographic details before submission.]**
-4. Marine and Hydrokinetic Data Repository. Experimental RO dataset, submission 649. [https://mhkdr.openei.org/submissions/649](https://mhkdr.openei.org/submissions/649). **[Verify full dataset citation, DOI, version and reuse terms.]**
+3. Es Sellami S, Taleb A, El Hachoumi M, Es Sellami A. Drift-aware digital-twin readiness for two-stage reverse osmosis: plant-scale time-aware machine learning and operating-regime validation. *Membranes*. 2026;16:328. [https://doi.org/10.3390/membranes16100328](https://doi.org/10.3390/membranes16100328). See also the [published correction](https://www.mdpi.com/2077-0375/16/11/383).
+4. Sitterley K, Jenne S, Binger Z. Experimental Wave Desalination Data with Variable Feed and Pressure Input [dataset]. National Renewable Energy Laboratory, Marine and Hydrokinetic Data Repository; 29 July 2025. [https://mhkdr.openei.org/submissions/649](https://mhkdr.openei.org/submissions/649). **[Verify exact reuse terms before redistribution.]**
+5. Li M. Physics-guided machine learning of feed-channel memory for transient reverse osmosis flux prediction. *Desalination*. 2026. Journal pre-proof. [https://doi.org/10.1016/j.desal.2026.120873](https://doi.org/10.1016/j.desal.2026.120873).
