@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "5b400995087ddb83c97d6b9d6c924c429087b7b8c9a47ffe95786b972be45005",
+  "archive_sha256": "2076115b43026d4c9ecb461b59459ad95b4fb1412557a132ca98a6414a020924",
+  "sklearn_version": "1.9.0",
+  "eligibility": [
+    {
+      "horizon_s": 10,
+      "file": "wec_sim_ss6.csv",
+      "raw_rows": 17399,
+      "eligible_origins": 867
+    },
+    {
+      "horizon_s": 10,
+      "file": "wec_sim_ss4.csv",
+      "raw_rows": 18999,
+      "eligible_origins": 947
+    },
+    {
+      "horizon_s": 60,
+      "file": "wec_sim_ss6.csv",
+      "raw_rows": 17399,
+      "eligible_origins": 857
+    },
+    {
+      "horizon_s": 60,
+      "file": "wec_sim_ss4.csv",
+      "raw_rows": 18999,
+      "eligible_origins": 937
+    }
+  ]
+}

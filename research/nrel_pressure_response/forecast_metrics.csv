@@ -1,0 +1,1121 @@
+horizon_s,file,split,phase_at_origin,model,n,mae_l_min,rmse_l_min
+5,ramp_dp_300.csv,ramp_holdout,all,persistence,2120,0.23630943396226414,0.4635869257602602
+5,ramp_dp_300.csv,ramp_holdout,High Hold,persistence,851,0.19775440658049354,0.42480683797311825
+5,ramp_dp_300.csv,ramp_holdout,Low Hold,persistence,849,0.17162426383981155,0.4003804801154514
+5,ramp_dp_300.csv,ramp_holdout,Ramp Down,persistence,208,0.43155288461538466,0.6100738014939101
+5,ramp_dp_300.csv,ramp_holdout,Ramp Up,persistence,212,0.45856132075471695,0.6462115978882482
+5,ramp_dp_300.csv,ramp_holdout,all,linear,2120,0.2550640189472491,0.4617125307664342
+5,ramp_dp_300.csv,ramp_holdout,High Hold,linear,851,0.1702977423165561,0.39480380144290994
+5,ramp_dp_300.csv,ramp_holdout,Low Hold,linear,849,0.22599544568903604,0.3886682320274711
+5,ramp_dp_300.csv,ramp_holdout,Ramp Down,linear,208,0.5333505124362947,0.6977621000245949
+5,ramp_dp_300.csv,ramp_holdout,Ramp Up,linear,212,0.4387042522643304,0.6507292150309564
+5,ramp_dp_300.csv,ramp_holdout,all,ridge,2120,0.2547372348087411,0.46135834913566637
+5,ramp_dp_300.csv,ramp_holdout,High Hold,ridge,851,0.17038615816277664,0.3946217625773133
+5,ramp_dp_300.csv,ramp_holdout,Low Hold,ridge,849,0.2254500939476826,0.38823566491718103
+5,ramp_dp_300.csv,ramp_holdout,Ramp Down,ridge,208,0.53313054742278,0.6976188655358238
+5,ramp_dp_300.csv,ramp_holdout,Ramp Up,ridge,212,0.4374812904362609,0.6498445621999794
+5,ramp_dp_300.csv,ramp_holdout,all,random_forest,2120,0.342393904173724,0.4900726336661167
+5,ramp_dp_300.csv,ramp_holdout,High Hold,random_forest,851,0.18901734852772378,0.40097143030479226
+5,ramp_dp_300.csv,ramp_holdout,Low Hold,random_forest,849,0.44115188535486716,0.501921723326312
+5,ramp_dp_300.csv,ramp_holdout,Ramp Down,random_forest,208,0.4938572745231809,0.6099494615162345
+5,ramp_dp_300.csv,ramp_holdout,Ramp Up,random_forest,212,0.41396721454763247,0.6183976086465428
+5,ramp_dp_300.csv,ramp_holdout,all,gradient_boosting,2120,0.33954379581183547,0.49101180039799
+5,ramp_dp_300.csv,ramp_holdout,High Hold,gradient_boosting,851,0.18749682337366166,0.39841647297482663
+5,ramp_dp_300.csv,ramp_holdout,Low Hold,gradient_boosting,849,0.4323781143457282,0.5002096150966859
+5,ramp_dp_300.csv,ramp_holdout,Ramp Down,gradient_boosting,208,0.49065122340528333,0.6116796391168695
+5,ramp_dp_300.csv,ramp_holdout,Ramp Up,gradient_boosting,212,0.42985177774661754,0.6361017983700724
+5,ramp_dp_400.csv,ramp_holdout,all,persistence,2115,0.2858198581560284,0.5848308296343312
+5,ramp_dp_400.csv,ramp_holdout,High Hold,persistence,838,0.2193102625298329,0.49081742251415317
+5,ramp_dp_400.csv,ramp_holdout,Low Hold,persistence,835,0.201674251497006,0.5215853768935835
+5,ramp_dp_400.csv,ramp_holdout,Ramp Down,persistence,223,0.5509730941704035,0.7690314303116452
+5,ramp_dp_400.csv,ramp_holdout,Ramp Up,persistence,219,0.5911506849315068,0.8613055079831964
+5,ramp_dp_400.csv,ramp_holdout,all,linear,2115,0.32545543735540483,0.5934631899274809
+5,ramp_dp_400.csv,ramp_holdout,High Hold,linear,838,0.1914116524403901,0.4642352491802403
+5,ramp_dp_400.csv,ramp_holdout,Low Hold,linear,835,0.28546874520700527,0.5025785400958893
+5,ramp_dp_400.csv,ramp_holdout,Ramp Down,linear,223,0.6855778457559162,0.8864081912791474
+5,ramp_dp_400.csv,ramp_holdout,Ramp Up,linear,219,0.6241325269872853,0.9019887549399178
+5,ramp_dp_400.csv,ramp_holdout,all,ridge,2115,0.32397566603891564,0.5929684915536936
+5,ramp_dp_400.csv,ramp_holdout,High Hold,ridge,838,0.19043579879229727,0.46423040106246605
+5,ramp_dp_400.csv,ramp_holdout,Low Hold,ridge,835,0.2839329086593127,0.5020993490290183
+5,ramp_dp_400.csv,ramp_holdout,Ramp Down,ridge,223,0.685291231308264,0.8867157900596723
+5,ramp_dp_400.csv,ramp_holdout,Ramp Up,ridge,219,0.6197233377721117,0.8995626208467935
+5,ramp_dp_400.csv,ramp_holdout,all,random_forest,2115,0.7084256435579794,0.913630849106294
+5,ramp_dp_400.csv,ramp_holdout,High Hold,random_forest,838,0.23069479294195472,0.4752298491664326
+5,ramp_dp_400.csv,ramp_holdout,Low Hold,random_forest,835,1.1786516984921427,1.2019569788345874
+5,ramp_dp_400.csv,ramp_holdout,Ramp Down,random_forest,223,0.8757124335143635,1.0218340742559218
+5,ramp_dp_400.csv,ramp_holdout,Ramp Up,random_forest,219,0.5732418206626766,0.790957866269746
+5,ramp_dp_400.csv,ramp_holdout,all,gradient_boosting,2115,0.6876132810202529,0.8996350568812838
+5,ramp_dp_400.csv,ramp_holdout,High Hold,gradient_boosting,838,0.21042129597788845,0.46830457429432376
+5,ramp_dp_400.csv,ramp_holdout,Low Hold,gradient_boosting,835,1.1478977389339526,1.1753283413109474
+5,ramp_dp_400.csv,ramp_holdout,Ramp Down,gradient_boosting,223,0.8590002662368383,1.0088542214025795
+5,ramp_dp_400.csv,ramp_holdout,Ramp Up,gradient_boosting,219,0.5840975888022777,0.8208113178590991
+5,sine_500-900psi_20s_period.csv,sine_transfer,all,persistence,32,1.8795625,2.155479702989569
+5,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,32,1.8795625,2.155479702989569
+5,sine_500-900psi_20s_period.csv,sine_transfer,all,linear,32,1.7403147208324312,1.984663427479665
+5,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,linear,32,1.7403147208324312,1.984663427479665
+5,sine_500-900psi_20s_period.csv,sine_transfer,all,ridge,32,1.7449512416088067,1.9906860453066464
+5,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,32,1.7449512416088067,1.9906860453066464
+5,sine_500-900psi_20s_period.csv,sine_transfer,all,random_forest,32,1.4866015624177713,1.704234410556956
+5,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,32,1.4866015624177713,1.704234410556956
+5,sine_500-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,32,1.4835584237658541,1.69723284641681
+5,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,32,1.4835584237658541,1.69723284641681
+5,sine_700-900psi_10s_period.csv,sine_transfer,all,persistence,18,1.103222222222222,1.3056849203047078
+5,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,18,1.103222222222222,1.3056849203047078
+5,sine_700-900psi_10s_period.csv,sine_transfer,all,linear,18,0.9498907528781029,1.1142960977023353
+5,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,linear,18,0.9498907528781029,1.1142960977023353
+5,sine_700-900psi_10s_period.csv,sine_transfer,all,ridge,18,0.9443561140007188,1.1081552015880052
+5,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,18,0.9443561140007188,1.1081552015880052
+5,sine_700-900psi_10s_period.csv,sine_transfer,all,random_forest,18,0.8686734757919311,1.0409008727172366
+5,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,18,0.8686734757919311,1.0409008727172366
+5,sine_700-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,18,0.9071237438046214,1.0664764077248325
+5,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,18,0.9071237438046214,1.0664764077248325
+5,sine_700-900psi_60s_period.csv,sine_transfer,all,persistence,103,0.28458252427184466,0.3598110345480309
+5,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,103,0.28458252427184466,0.3598110345480309
+5,sine_700-900psi_60s_period.csv,sine_transfer,all,linear,103,0.2853603732217175,0.350909503334886
+5,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,linear,103,0.2853603732217175,0.350909503334886
+5,sine_700-900psi_60s_period.csv,sine_transfer,all,ridge,103,0.28387170923552507,0.3501880668330686
+5,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,103,0.28387170923552507,0.3501880668330686
+5,sine_700-900psi_60s_period.csv,sine_transfer,all,random_forest,103,0.31903816195999585,0.39037428898437226
+5,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,103,0.31903816195999585,0.39037428898437226
+5,sine_700-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,103,0.34577414272530355,0.41237407673021836
+5,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,103,0.34577414272530355,0.41237407673021836
+5,sine_250-650psi_30s_period.csv,sine_transfer,all,persistence,64,0.7844687499999999,0.9387807085523221
+5,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,persistence,64,0.7844687499999999,0.9387807085523221
+5,sine_250-650psi_30s_period.csv,sine_transfer,all,linear,64,0.8278668643913651,0.9876573868979359
+5,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,linear,64,0.8278668643913651,0.9876573868979359
+5,sine_250-650psi_30s_period.csv,sine_transfer,all,ridge,64,0.828783521319431,0.9892698171603316
+5,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,ridge,64,0.828783521319431,0.9892698171603316
+5,sine_250-650psi_30s_period.csv,sine_transfer,all,random_forest,64,1.1777932332534824,1.3604999899030308
+5,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,random_forest,64,1.1777932332534824,1.3604999899030308
+5,sine_250-650psi_30s_period.csv,sine_transfer,all,gradient_boosting,64,1.1768837968266754,1.3629118832367582
+5,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,64,1.1768837968266754,1.3629118832367582
+5,sine_250-650psi_20s_period.csv,sine_transfer,all,persistence,32,1.1193125,1.3566511157994896
+5,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,persistence,32,1.1193125,1.3566511157994896
+5,sine_250-650psi_20s_period.csv,sine_transfer,all,linear,32,1.2021442092542014,1.4158401890449046
+5,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,linear,32,1.2021442092542014,1.4158401890449046
+5,sine_250-650psi_20s_period.csv,sine_transfer,all,ridge,32,1.2097852896951355,1.4230168066949405
+5,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,ridge,32,1.2097852896951355,1.4230168066949405
+5,sine_250-650psi_20s_period.csv,sine_transfer,all,random_forest,32,1.1493484519243387,1.4009711049467841
+5,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,random_forest,32,1.1493484519243387,1.4009711049467841
+5,sine_250-650psi_20s_period.csv,sine_transfer,all,gradient_boosting,32,1.0697748277253796,1.2948910264979352
+5,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,32,1.0697748277253796,1.2948910264979352
+5,sine_500-900psi_30s_period.csv,sine_transfer,all,persistence,69,0.8977971014492755,1.0559901734281485
+5,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,69,0.8977971014492755,1.0559901734281485
+5,sine_500-900psi_30s_period.csv,sine_transfer,all,linear,69,0.8946223059690224,1.0557915245603124
+5,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,linear,69,0.8946223059690224,1.0557915245603124
+5,sine_500-900psi_30s_period.csv,sine_transfer,all,ridge,69,0.8955510864311681,1.056297852330751
+5,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,69,0.8955510864311681,1.056297852330751
+5,sine_500-900psi_30s_period.csv,sine_transfer,all,random_forest,69,0.8214809400482729,0.977306227921806
+5,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,69,0.8214809400482729,0.977306227921806
+5,sine_500-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,69,0.8431092179415154,0.9653375145379738
+5,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,69,0.8431092179415154,0.9653375145379738
+5,sine_300-600psi_10s_period.csv,sine_transfer,all,persistence,17,1.0823529411764707,1.253124142951152
+5,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.0823529411764707,1.253124142951152
+5,sine_300-600psi_10s_period.csv,sine_transfer,all,linear,17,1.0911161723034135,1.2240690442784006
+5,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,linear,17,1.0911161723034135,1.2240690442784006
+5,sine_300-600psi_10s_period.csv,sine_transfer,all,ridge,17,1.0756725422437032,1.2105566943551498
+5,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,1.0756725422437032,1.2105566943551498
+5,sine_300-600psi_10s_period.csv,sine_transfer,all,random_forest,17,1.1913531428606452,1.3981490171053939
+5,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,1.1913531428606452,1.3981490171053939
+5,sine_300-600psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,1.0795212523896125,1.304019414207754
+5,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,1.0795212523896125,1.304019414207754
+5,sine_300-600psi_60s_period.csv,sine_transfer,all,persistence,127,0.42040944881889764,0.6417765819211247
+5,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,persistence,127,0.42040944881889764,0.6417765819211247
+5,sine_300-600psi_60s_period.csv,sine_transfer,all,linear,127,0.42267382836177336,0.5760752461707688
+5,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,linear,127,0.42267382836177336,0.5760752461707688
+5,sine_300-600psi_60s_period.csv,sine_transfer,all,ridge,127,0.4215020226429937,0.5761158005189131
+5,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,ridge,127,0.4215020226429937,0.5761158005189131
+5,sine_300-600psi_60s_period.csv,sine_transfer,all,random_forest,127,1.2460667032879729,1.434376663470624
+5,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,random_forest,127,1.2460667032879729,1.434376663470624
+5,sine_300-600psi_60s_period.csv,sine_transfer,all,gradient_boosting,127,1.2031957411859695,1.3964854210079614
+5,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,127,1.2031957411859695,1.3964854210079614
+5,sine_350-550psi_60s_period.csv,sine_transfer,all,persistence,124,0.24052419354838708,0.3205367851669466
+5,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,persistence,124,0.24052419354838708,0.3205367851669466
+5,sine_350-550psi_60s_period.csv,sine_transfer,all,linear,124,0.31062564140419746,0.3791639247020783
+5,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,linear,124,0.31062564140419746,0.3791639247020783
+5,sine_350-550psi_60s_period.csv,sine_transfer,all,ridge,124,0.3074376126760304,0.3757986323523071
+5,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,ridge,124,0.3074376126760304,0.3757986323523071
+5,sine_350-550psi_60s_period.csv,sine_transfer,all,random_forest,124,1.3730827499072626,1.4815868626303867
+5,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,random_forest,124,1.3730827499072626,1.4815868626303867
+5,sine_350-550psi_60s_period.csv,sine_transfer,all,gradient_boosting,124,1.312685700802185,1.4277147548875102
+5,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,124,1.312685700802185,1.4277147548875102
+5,sine_600-900psi_30s_period.csv,sine_transfer,all,persistence,64,0.74075,0.8597457109517906
+5,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,64,0.74075,0.8597457109517906
+5,sine_600-900psi_30s_period.csv,sine_transfer,all,linear,64,0.7253419733395954,0.8429621886569064
+5,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,linear,64,0.7253419733395954,0.8429621886569064
+5,sine_600-900psi_30s_period.csv,sine_transfer,all,ridge,64,0.7252718107378715,0.8428084130305535
+5,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,64,0.7252718107378715,0.8428084130305535
+5,sine_600-900psi_30s_period.csv,sine_transfer,all,random_forest,64,0.6849522530577131,0.8352109315635906
+5,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,64,0.6849522530577131,0.8352109315635906
+5,sine_600-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,64,0.6894692280845167,0.8261912794126767
+5,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,64,0.6894692280845167,0.8261912794126767
+5,sine_600-900psi_20s_period.csv,sine_transfer,all,persistence,34,1.2858823529411765,1.4989612677961164
+5,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,34,1.2858823529411765,1.4989612677961164
+5,sine_600-900psi_20s_period.csv,sine_transfer,all,linear,34,1.2135902243681527,1.4170367797348224
+5,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,linear,34,1.2135902243681527,1.4170367797348224
+5,sine_600-900psi_20s_period.csv,sine_transfer,all,ridge,34,1.2154939573673014,1.4199768944138083
+5,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,34,1.2154939573673014,1.4199768944138083
+5,sine_600-900psi_20s_period.csv,sine_transfer,all,random_forest,34,1.1010510482663833,1.2958783072571933
+5,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,34,1.1010510482663833,1.2958783072571933
+5,sine_600-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,34,1.0971005791739878,1.2989745824608903
+5,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,34,1.0971005791739878,1.2989745824608903
+5,sine_300-600psi_20s_period.csv,sine_transfer,all,persistence,32,0.9834375,1.1770754807997659
+5,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,persistence,32,0.9834375,1.1770754807997659
+5,sine_300-600psi_20s_period.csv,sine_transfer,all,linear,32,1.005622340350782,1.1554811403113916
+5,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,linear,32,1.005622340350782,1.1554811403113916
+5,sine_300-600psi_20s_period.csv,sine_transfer,all,ridge,32,1.008981465637647,1.1607876149814176
+5,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,ridge,32,1.008981465637647,1.1607876149814176
+5,sine_300-600psi_20s_period.csv,sine_transfer,all,random_forest,32,1.1493000300243943,1.3562531865175007
+5,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,random_forest,32,1.1493000300243943,1.3562531865175007
+5,sine_300-600psi_20s_period.csv,sine_transfer,all,gradient_boosting,32,1.1509577825005848,1.3617433420649414
+5,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,32,1.1509577825005848,1.3617433420649414
+5,sine_550-900psi_10s_period.csv,sine_transfer,all,persistence,17,1.782764705882353,2.0913516738055824
+5,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.782764705882353,2.0913516738055824
+5,sine_550-900psi_10s_period.csv,sine_transfer,all,linear,17,1.5438612540194725,1.8078353578417918
+5,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,linear,17,1.5438612540194725,1.8078353578417918
+5,sine_550-900psi_10s_period.csv,sine_transfer,all,ridge,17,1.537566959862336,1.8003338302016219
+5,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,1.537566959862336,1.8003338302016219
+5,sine_550-900psi_10s_period.csv,sine_transfer,all,random_forest,17,1.4022321345826891,1.6550724320854453
+5,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,1.4022321345826891,1.6550724320854453
+5,sine_550-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,1.445983388307725,1.6847390972977918
+5,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,1.445983388307725,1.6847390972977918
+5,sine_300-600psi_30s_period.csv,sine_transfer,all,persistence,64,0.6834375,0.8906056225962197
+5,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,persistence,64,0.6834375,0.8906056225962197
+5,sine_300-600psi_30s_period.csv,sine_transfer,all,linear,64,0.6769590237716313,0.8207763355320696
+5,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,linear,64,0.6769590237716313,0.8207763355320696
+5,sine_300-600psi_30s_period.csv,sine_transfer,all,ridge,64,0.6784716860826536,0.8224458725636353
+5,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,ridge,64,0.6784716860826536,0.8224458725636353
+5,sine_300-600psi_30s_period.csv,sine_transfer,all,random_forest,64,1.2011978966867622,1.39614293707301
+5,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,random_forest,64,1.2011978966867622,1.39614293707301
+5,sine_300-600psi_30s_period.csv,sine_transfer,all,gradient_boosting,64,1.1622517675534692,1.361427993858549
+5,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,64,1.1622517675534692,1.361427993858549
+5,sine_350-550psi_30s_period.csv,sine_transfer,all,persistence,34,0.46044117647058824,0.5667430946152917
+5,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,persistence,34,0.46044117647058824,0.5667430946152917
+5,sine_350-550psi_30s_period.csv,sine_transfer,all,linear,34,0.5158055045436989,0.6090392927705486
+5,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,linear,34,0.5158055045436989,0.6090392927705486
+5,sine_350-550psi_30s_period.csv,sine_transfer,all,ridge,34,0.514942898884498,0.608484080241933
+5,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,ridge,34,0.514942898884498,0.608484080241933
+5,sine_350-550psi_30s_period.csv,sine_transfer,all,random_forest,34,1.4005784994843913,1.5128931941290071
+5,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,random_forest,34,1.4005784994843913,1.5128931941290071
+5,sine_350-550psi_30s_period.csv,sine_transfer,all,gradient_boosting,34,1.3932750714533224,1.5046840405237432
+5,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,34,1.3932750714533224,1.5046840405237432
+5,sine_600-900psi_60s_period.csv,sine_transfer,all,persistence,129,0.3942093023255814,0.46697523298035226
+5,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,129,0.3942093023255814,0.46697523298035226
+5,sine_600-900psi_60s_period.csv,sine_transfer,all,linear,129,0.3875108151228642,0.4524710385710773
+5,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,linear,129,0.3875108151228642,0.4524710385710773
+5,sine_600-900psi_60s_period.csv,sine_transfer,all,ridge,129,0.3875723670469953,0.4524445764520629
+5,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,129,0.3875723670469953,0.4524445764520629
+5,sine_600-900psi_60s_period.csv,sine_transfer,all,random_forest,129,0.39423628677271494,0.46783247149111973
+5,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,129,0.39423628677271494,0.46783247149111973
+5,sine_600-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,129,0.4192570629029975,0.49496483360811777
+5,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,129,0.4192570629029975,0.49496483360811777
+5,sine_600-900psi_10s_period.csv,sine_transfer,all,persistence,18,1.3722222222222222,1.646541864366379
+5,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,18,1.3722222222222222,1.646541864366379
+5,sine_600-900psi_10s_period.csv,sine_transfer,all,linear,18,1.1974561309928138,1.4459593795215526
+5,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,linear,18,1.1974561309928138,1.4459593795215526
+5,sine_600-900psi_10s_period.csv,sine_transfer,all,ridge,18,1.1941194124090466,1.4400316442142966
+5,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,18,1.1941194124090466,1.4400316442142966
+5,sine_600-900psi_10s_period.csv,sine_transfer,all,random_forest,18,1.1446193118048844,1.3811081970085124
+5,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,18,1.1446193118048844,1.3811081970085124
+5,sine_600-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,18,1.1812116675593944,1.4117367283084619
+5,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,18,1.1812116675593944,1.4117367283084619
+5,sine_500-900psi_10s_period.csv,sine_transfer,all,persistence,18,1.9712222222222222,2.339586834369598
+5,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,18,1.9712222222222222,2.339586834369598
+5,sine_500-900psi_10s_period.csv,sine_transfer,all,linear,18,1.7160109206368852,2.0244888989372836
+5,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,linear,18,1.7160109206368852,2.0244888989372836
+5,sine_500-900psi_10s_period.csv,sine_transfer,all,ridge,18,1.706675758518511,2.0149539779896006
+5,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,18,1.706675758518511,2.0149539779896006
+5,sine_500-900psi_10s_period.csv,sine_transfer,all,random_forest,18,1.508450745844216,1.7988551388569103
+5,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,18,1.508450745844216,1.7988551388569103
+5,sine_500-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,18,1.5862171750029967,1.8663159917049108
+5,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,18,1.5862171750029967,1.8663159917049108
+5,sine_700-900psi_20s_period.csv,sine_transfer,all,persistence,34,0.8958529411764706,1.0130536685161935
+5,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,34,0.8958529411764706,1.0130536685161935
+5,sine_700-900psi_20s_period.csv,sine_transfer,all,linear,34,0.8296375721313077,0.9380223837221731
+5,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,linear,34,0.8296375721313077,0.9380223837221731
+5,sine_700-900psi_20s_period.csv,sine_transfer,all,ridge,34,0.8306658978484417,0.9400234533989344
+5,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,34,0.8306658978484417,0.9400234533989344
+5,sine_700-900psi_20s_period.csv,sine_transfer,all,random_forest,34,0.7686726680481994,0.8949801087731502
+5,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,34,0.7686726680481994,0.8949801087731502
+5,sine_700-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,34,0.8086304941708254,0.9315133467571928
+5,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,34,0.8086304941708254,0.9315133467571928
+5,sine_500-900psi_60s_period.csv,sine_transfer,all,persistence,129,0.4990387596899225,0.567921478904919
+5,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,129,0.4990387596899225,0.567921478904919
+5,sine_500-900psi_60s_period.csv,sine_transfer,all,linear,129,0.5198594518104488,0.5963098067077616
+5,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,linear,129,0.5198594518104488,0.5963098067077616
+5,sine_500-900psi_60s_period.csv,sine_transfer,all,ridge,129,0.518560213975288,0.5947996147769086
+5,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,129,0.518560213975288,0.5947996147769086
+5,sine_500-900psi_60s_period.csv,sine_transfer,all,random_forest,129,0.5991584620312242,0.690008841145112
+5,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,129,0.5991584620312242,0.690008841145112
+5,sine_500-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,129,0.5993467918007772,0.6769745332736552
+5,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,129,0.5993467918007772,0.6769745332736552
+5,sine_700-900psi_30s_period.csv,sine_transfer,all,persistence,64,0.5070625,0.5880328700421431
+5,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,64,0.5070625,0.5880328700421431
+5,sine_700-900psi_30s_period.csv,sine_transfer,all,linear,64,0.5089478997877084,0.5853817617757574
+5,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,linear,64,0.5089478997877084,0.5853817617757574
+5,sine_700-900psi_30s_period.csv,sine_transfer,all,ridge,64,0.5075735986054889,0.5836241750495013
+5,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,64,0.5075735986054889,0.5836241750495013
+5,sine_700-900psi_30s_period.csv,sine_transfer,all,random_forest,64,0.4668486951380304,0.5428526859300622
+5,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,64,0.4668486951380304,0.5428526859300622
+5,sine_700-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,64,0.4884961783750585,0.5588272351463656
+5,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,64,0.4884961783750585,0.5588272351463656
+5,sine_250-650psi_60s_period.csv,sine_transfer,all,persistence,132,0.4003409090909091,0.5154094650534338
+5,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,persistence,132,0.4003409090909091,0.5154094650534338
+5,sine_250-650psi_60s_period.csv,sine_transfer,all,linear,132,0.44833977411615705,0.5472672620601972
+5,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,linear,132,0.44833977411615705,0.5472672620601972
+5,sine_250-650psi_60s_period.csv,sine_transfer,all,ridge,132,0.44930794453359046,0.5478371029742937
+5,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,ridge,132,0.44930794453359046,0.5478371029742937
+5,sine_250-650psi_60s_period.csv,sine_transfer,all,random_forest,132,1.1933600794431638,1.406663374814391
+5,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,random_forest,132,1.1933600794431638,1.406663374814391
+5,sine_250-650psi_60s_period.csv,sine_transfer,all,gradient_boosting,132,1.1522038673021961,1.3646851816673324
+5,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,132,1.1522038673021961,1.3646851816673324
+5,sine_250-650psi_10s_period.csv,sine_transfer,all,persistence,17,1.1825294117647058,1.3704788986937033
+5,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.1825294117647058,1.3704788986937033
+5,sine_250-650psi_10s_period.csv,sine_transfer,all,linear,17,1.2478577657417995,1.5053332676435407
+5,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,linear,17,1.2478577657417995,1.5053332676435407
+5,sine_250-650psi_10s_period.csv,sine_transfer,all,ridge,17,1.2367738394563799,1.4881473355305812
+5,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,1.2367738394563799,1.4881473355305812
+5,sine_250-650psi_10s_period.csv,sine_transfer,all,random_forest,17,1.1671597524468666,1.4012612721613078
+5,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,1.1671597524468666,1.4012612721613078
+5,sine_250-650psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,1.1139814533470018,1.322634790361889
+5,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,1.1139814533470018,1.322634790361889
+10,ramp_dp_300.csv,ramp_holdout,all,persistence,2113,0.3765044959772835,0.7032856780231251
+10,ramp_dp_300.csv,ramp_holdout,High Hold,persistence,848,0.3353125,0.7031117870875935
+10,ramp_dp_300.csv,ramp_holdout,Low Hold,persistence,849,0.3103957597173145,0.68876652180167
+10,ramp_dp_300.csv,ramp_holdout,Ramp Down,persistence,204,0.5759117647058823,0.7054507250617835
+10,ramp_dp_300.csv,ramp_holdout,Ramp Up,persistence,212,0.6141367924528301,0.7573606323004191
+10,ramp_dp_300.csv,ramp_holdout,all,linear,2113,0.45081279787179085,0.6821535707781388
+10,ramp_dp_300.csv,ramp_holdout,High Hold,linear,848,0.32751470369637437,0.6593083080657821
+10,ramp_dp_300.csv,ramp_holdout,Low Hold,linear,849,0.4801126596897485,0.6576279056620653
+10,ramp_dp_300.csv,ramp_holdout,Ramp Down,linear,204,0.7491112152828281,0.8461783839283648
+10,ramp_dp_300.csv,ramp_holdout,Ramp Up,linear,212,0.5396256470484674,0.6915809692244401
+10,ramp_dp_300.csv,ramp_holdout,all,ridge,2113,0.450462367152608,0.6816052004178994
+10,ramp_dp_300.csv,ramp_holdout,High Hold,ridge,848,0.32751945753695466,0.6588346946395475
+10,ramp_dp_300.csv,ramp_holdout,Low Hold,ridge,849,0.4796421493052164,0.6571298282357367
+10,ramp_dp_300.csv,ramp_holdout,Ramp Down,ridge,204,0.748625641177176,0.8456340177013258
+10,ramp_dp_300.csv,ramp_holdout,Ramp Up,ridge,212,0.5384654068011817,0.6905333790811147
+10,ramp_dp_300.csv,ramp_holdout,all,random_forest,2113,0.5124148613987621,0.6890373174698767
+10,ramp_dp_300.csv,ramp_holdout,High Hold,random_forest,848,0.3617210084381632,0.6510622255244923
+10,ramp_dp_300.csv,ramp_holdout,Low Hold,random_forest,849,0.62982216004947,0.7205599953598786
+10,ramp_dp_300.csv,ramp_holdout,Ramp Down,random_forest,204,0.6771120936465734,0.755740420716608
+10,ramp_dp_300.csv,ramp_holdout,Ramp Up,random_forest,212,0.48652502827415456,0.6384769403118328
+10,ramp_dp_300.csv,ramp_holdout,all,gradient_boosting,2113,0.4927173169347884,0.6885376208883085
+10,ramp_dp_300.csv,ramp_holdout,High Hold,gradient_boosting,848,0.35818754992279406,0.6583891414410292
+10,ramp_dp_300.csv,ramp_holdout,Low Hold,gradient_boosting,849,0.571516903493025,0.6948403410130438
+10,ramp_dp_300.csv,ramp_holdout,Ramp Down,gradient_boosting,204,0.6854169221708217,0.7784574849092895
+10,ramp_dp_300.csv,ramp_holdout,Ramp Up,gradient_boosting,212,0.5298384205672291,0.6889584439414246
+10,ramp_dp_400.csv,ramp_holdout,all,persistence,2108,0.47835815939278936,0.9179129214714076
+10,ramp_dp_400.csv,ramp_holdout,High Hold,persistence,834,0.39897841726618705,0.8707816646175164
+10,ramp_dp_400.csv,ramp_holdout,Low Hold,persistence,835,0.3952179640718563,0.9234248391357762
+10,ramp_dp_400.csv,ramp_holdout,Ramp Down,persistence,220,0.7774727272727273,0.9703754802792952
+10,ramp_dp_400.csv,ramp_holdout,Ramp Up,persistence,219,0.7971689497716894,1.0126184602893242
+10,ramp_dp_400.csv,ramp_holdout,all,linear,2108,0.5895865718000216,0.8967348190687487
+10,ramp_dp_400.csv,ramp_holdout,High Hold,linear,834,0.3897312365293153,0.8244436487881248
+10,ramp_dp_400.csv,ramp_holdout,Low Hold,linear,835,0.6391885909540483,0.8714122276755188
+10,ramp_dp_400.csv,ramp_holdout,Ramp Down,linear,220,1.020150878481711,1.1657098578258402
+10,ramp_dp_400.csv,ramp_holdout,Ramp Up,linear,219,0.7290272848236984,0.9441448586585764
+10,ramp_dp_400.csv,ramp_holdout,all,ridge,2108,0.5886846567935634,0.8962930089701819
+10,ramp_dp_400.csv,ramp_holdout,High Hold,ridge,834,0.38941115465679893,0.8243772390309769
+10,ramp_dp_400.csv,ramp_holdout,Low Hold,ridge,835,0.638471436489575,0.8711562656387966
+10,ramp_dp_400.csv,ramp_holdout,Ramp Down,ridge,220,1.0199391374371658,1.1656985449866564
+10,ramp_dp_400.csv,ramp_holdout,Ramp Up,ridge,219,0.7245118439821437,0.9412377273837367
+10,ramp_dp_400.csv,ramp_holdout,all,random_forest,2108,0.875531045644239,1.1001735599520992
+10,ramp_dp_400.csv,ramp_holdout,High Hold,random_forest,834,0.43526300881953106,0.8218256864273604
+10,ramp_dp_400.csv,ramp_holdout,Low Hold,random_forest,835,1.30806793493245,1.339549114523762
+10,ramp_dp_400.csv,ramp_holdout,Ramp Down,random_forest,220,1.160432552111983,1.2632205510367904
+10,ramp_dp_400.csv,ramp_holdout,Ramp Up,random_forest,219,0.6167954690837215,0.7961854000252856
+10,ramp_dp_400.csv,ramp_holdout,all,gradient_boosting,2108,0.8446087436712572,1.0785777010545352
+10,ramp_dp_400.csv,ramp_holdout,High Hold,gradient_boosting,834,0.42073400881161965,0.8338985725832524
+10,ramp_dp_400.csv,ramp_holdout,Low Hold,gradient_boosting,835,1.239691445520673,1.2821091761950578
+10,ramp_dp_400.csv,ramp_holdout,Ramp Down,gradient_boosting,220,1.128099075982707,1.2375681634623548
+10,ramp_dp_400.csv,ramp_holdout,Ramp Up,gradient_boosting,219,0.6676662766400085,0.8622576892281512
+10,sine_500-900psi_20s_period.csv,sine_transfer,all,persistence,31,2.1169032258064515,2.3539652339362713
+10,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,31,2.1169032258064515,2.3539652339362713
+10,sine_500-900psi_20s_period.csv,sine_transfer,all,linear,31,1.7497888587792474,1.94951202911482
+10,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,linear,31,1.7497888587792474,1.94951202911482
+10,sine_500-900psi_20s_period.csv,sine_transfer,all,ridge,31,1.7556582703988446,1.9556334422748651
+10,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,31,1.7556582703988446,1.9556334422748651
+10,sine_500-900psi_20s_period.csv,sine_transfer,all,random_forest,31,1.58992067375674,1.8090429586923011
+10,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,31,1.58992067375674,1.8090429586923011
+10,sine_500-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,31,1.5951297547499352,1.8144243276074208
+10,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,31,1.5951297547499352,1.8144243276074208
+10,sine_700-900psi_10s_period.csv,sine_transfer,all,persistence,17,1.020470588235294,1.176685524483671
+10,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.020470588235294,1.176685524483671
+10,sine_700-900psi_10s_period.csv,sine_transfer,all,linear,17,0.8414646682504072,0.9837134173872117
+10,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,linear,17,0.8414646682504072,0.9837134173872117
+10,sine_700-900psi_10s_period.csv,sine_transfer,all,ridge,17,0.8452238087147139,0.9875140903678573
+10,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,0.8452238087147139,0.9875140903678573
+10,sine_700-900psi_10s_period.csv,sine_transfer,all,random_forest,17,0.7142372326223727,0.8533908361939413
+10,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,0.7142372326223727,0.8533908361939413
+10,sine_700-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,0.6737562150353751,0.8187363171697082
+10,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,0.6737562150353751,0.8187363171697082
+10,sine_700-900psi_60s_period.csv,sine_transfer,all,persistence,102,0.4982254901960786,0.5934246156925107
+10,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,102,0.4982254901960786,0.5934246156925107
+10,sine_700-900psi_60s_period.csv,sine_transfer,all,linear,102,0.4796538132966719,0.5509881065253845
+10,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,linear,102,0.4796538132966719,0.5509881065253845
+10,sine_700-900psi_60s_period.csv,sine_transfer,all,ridge,102,0.4783488262960475,0.5502225663106
+10,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,102,0.4783488262960475,0.5502225663106
+10,sine_700-900psi_60s_period.csv,sine_transfer,all,random_forest,102,0.5086483062603687,0.5942647749017521
+10,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,102,0.5086483062603687,0.5942647749017521
+10,sine_700-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,102,0.4967622836943686,0.5706940356755228
+10,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,102,0.4967622836943686,0.5706940356755228
+10,sine_250-650psi_30s_period.csv,sine_transfer,all,persistence,63,1.1324285714285716,1.3924748950459873
+10,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,persistence,63,1.1324285714285716,1.3924748950459873
+10,sine_250-650psi_30s_period.csv,sine_transfer,all,linear,63,1.2669749593761868,1.4235484400020086
+10,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,linear,63,1.2669749593761868,1.4235484400020086
+10,sine_250-650psi_30s_period.csv,sine_transfer,all,ridge,63,1.2673333148156904,1.425247458365621
+10,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,ridge,63,1.2673333148156904,1.425247458365621
+10,sine_250-650psi_30s_period.csv,sine_transfer,all,random_forest,63,1.2658411080935554,1.5236876238389303
+10,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,random_forest,63,1.2658411080935554,1.5236876238389303
+10,sine_250-650psi_30s_period.csv,sine_transfer,all,gradient_boosting,63,1.1813553410805153,1.4099335167600942
+10,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,63,1.1813553410805153,1.4099335167600942
+10,sine_250-650psi_20s_period.csv,sine_transfer,all,persistence,31,1.2500967741935487,1.4442924487164484
+10,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,persistence,31,1.2500967741935487,1.4442924487164484
+10,sine_250-650psi_20s_period.csv,sine_transfer,all,linear,31,1.2516906857927808,1.3930316933041529
+10,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,linear,31,1.2516906857927808,1.3930316933041529
+10,sine_250-650psi_20s_period.csv,sine_transfer,all,ridge,31,1.2509205463475757,1.3933552470471213
+10,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,ridge,31,1.2509205463475757,1.3933552470471213
+10,sine_250-650psi_20s_period.csv,sine_transfer,all,random_forest,31,1.238612904887266,1.5008879098108754
+10,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,random_forest,31,1.238612904887266,1.5008879098108754
+10,sine_250-650psi_20s_period.csv,sine_transfer,all,gradient_boosting,31,1.0943294595694648,1.3347531447836183
+10,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,31,1.0943294595694648,1.3347531447836183
+10,sine_500-900psi_30s_period.csv,sine_transfer,all,persistence,68,1.5913529411764704,1.8461475309092588
+10,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,68,1.5913529411764704,1.8461475309092588
+10,sine_500-900psi_30s_period.csv,sine_transfer,all,linear,68,1.431850139421961,1.6593699120657674
+10,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,linear,68,1.431850139421961,1.6593699120657674
+10,sine_500-900psi_30s_period.csv,sine_transfer,all,ridge,68,1.4339491831603173,1.6614909085991312
+10,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,68,1.4339491831603173,1.6614909085991312
+10,sine_500-900psi_30s_period.csv,sine_transfer,all,random_forest,68,1.238760471419459,1.445893204315459
+10,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,68,1.238760471419459,1.445893204315459
+10,sine_500-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,68,1.2387828888883212,1.4270586570721304
+10,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,68,1.2387828888883212,1.4270586570721304
+10,sine_300-600psi_10s_period.csv,sine_transfer,all,persistence,16,0.9838749999999999,1.15392709908382
+10,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,persistence,16,0.9838749999999999,1.15392709908382
+10,sine_300-600psi_10s_period.csv,sine_transfer,all,linear,16,0.9308666374373955,1.0376036925005554
+10,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,linear,16,0.9308666374373955,1.0376036925005554
+10,sine_300-600psi_10s_period.csv,sine_transfer,all,ridge,16,0.9408437935282641,1.045411681711702
+10,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,ridge,16,0.9408437935282641,1.045411681711702
+10,sine_300-600psi_10s_period.csv,sine_transfer,all,random_forest,16,1.3173055354402536,1.5152504418507977
+10,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,random_forest,16,1.3173055354402536,1.5152504418507977
+10,sine_300-600psi_10s_period.csv,sine_transfer,all,gradient_boosting,16,1.1102329893625684,1.3395981111000026
+10,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,16,1.1102329893625684,1.3395981111000026
+10,sine_300-600psi_60s_period.csv,sine_transfer,all,persistence,126,0.6732857142857143,0.8560441966783413
+10,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,persistence,126,0.6732857142857143,0.8560441966783413
+10,sine_300-600psi_60s_period.csv,sine_transfer,all,linear,126,0.7184761861455315,0.870310924126157
+10,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,linear,126,0.7184761861455315,0.870310924126157
+10,sine_300-600psi_60s_period.csv,sine_transfer,all,ridge,126,0.7179946366595968,0.8691142392033547
+10,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,ridge,126,0.7179946366595968,0.8691142392033547
+10,sine_300-600psi_60s_period.csv,sine_transfer,all,random_forest,126,1.3886291543468676,1.5620341211558484
+10,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,random_forest,126,1.3886291543468676,1.5620341211558484
+10,sine_300-600psi_60s_period.csv,sine_transfer,all,gradient_boosting,126,1.241923419773894,1.4273498715466086
+10,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,126,1.241923419773894,1.4273498715466086
+10,sine_350-550psi_60s_period.csv,sine_transfer,all,persistence,123,0.45343089430894307,0.5483569248884987
+10,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,persistence,123,0.45343089430894307,0.5483569248884987
+10,sine_350-550psi_60s_period.csv,sine_transfer,all,linear,123,0.5992854226522365,0.7398029472326025
+10,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,linear,123,0.5992854226522365,0.7398029472326025
+10,sine_350-550psi_60s_period.csv,sine_transfer,all,ridge,123,0.5961255060949924,0.7363234745454358
+10,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,ridge,123,0.5961255060949924,0.7363234745454358
+10,sine_350-550psi_60s_period.csv,sine_transfer,all,random_forest,123,1.5231815170646474,1.6224364990753526
+10,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,random_forest,123,1.5231815170646474,1.6224364990753526
+10,sine_350-550psi_60s_period.csv,sine_transfer,all,gradient_boosting,123,1.3548687336875926,1.4686526241323044
+10,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,123,1.3548687336875926,1.4686526241323044
+10,sine_600-900psi_30s_period.csv,sine_transfer,all,persistence,63,1.2970634920634923,1.4767652606019128
+10,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,63,1.2970634920634923,1.4767652606019128
+10,sine_600-900psi_30s_period.csv,sine_transfer,all,linear,63,1.1564549887978712,1.316604300229748
+10,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,linear,63,1.1564549887978712,1.316604300229748
+10,sine_600-900psi_30s_period.csv,sine_transfer,all,ridge,63,1.1574563983933945,1.3178393388921188
+10,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,63,1.1574563983933945,1.3178393388921188
+10,sine_600-900psi_30s_period.csv,sine_transfer,all,random_forest,63,1.1160560618232502,1.2778019204695672
+10,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,63,1.1160560618232502,1.2778019204695672
+10,sine_600-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,63,1.1346616268619334,1.3004585767635268
+10,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,63,1.1346616268619334,1.3004585767635268
+10,sine_600-900psi_20s_period.csv,sine_transfer,all,persistence,33,1.4273333333333331,1.631934007875504
+10,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,33,1.4273333333333331,1.631934007875504
+10,sine_600-900psi_20s_period.csv,sine_transfer,all,linear,33,1.1944869959517501,1.3734125531846815
+10,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,linear,33,1.1944869959517501,1.3734125531846815
+10,sine_600-900psi_20s_period.csv,sine_transfer,all,ridge,33,1.1968225226219067,1.374530554028159
+10,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,33,1.1968225226219067,1.374530554028159
+10,sine_600-900psi_20s_period.csv,sine_transfer,all,random_forest,33,1.1508917623556125,1.3159696187390462
+10,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,33,1.1508917623556125,1.3159696187390462
+10,sine_600-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,33,1.1957937241266503,1.3765903598304723
+10,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,33,1.1957937241266503,1.3765903598304723
+10,sine_300-600psi_20s_period.csv,sine_transfer,all,persistence,31,1.090967741935484,1.2616910567094646
+10,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,persistence,31,1.090967741935484,1.2616910567094646
+10,sine_300-600psi_20s_period.csv,sine_transfer,all,linear,31,1.1075032632441342,1.2507242969564707
+10,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,linear,31,1.1075032632441342,1.2507242969564707
+10,sine_300-600psi_20s_period.csv,sine_transfer,all,ridge,31,1.1047858949727285,1.2490743303159517
+10,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,ridge,31,1.1047858949727285,1.2490743303159517
+10,sine_300-600psi_20s_period.csv,sine_transfer,all,random_forest,31,1.31222049361003,1.5066481327697019
+10,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,random_forest,31,1.31222049361003,1.5066481327697019
+10,sine_300-600psi_20s_period.csv,sine_transfer,all,gradient_boosting,31,1.1825102408386448,1.3908787761800627
+10,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,31,1.1825102408386448,1.3908787761800627
+10,sine_550-900psi_10s_period.csv,sine_transfer,all,persistence,16,1.5821874999999999,1.758454523864635
+10,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,16,1.5821874999999999,1.758454523864635
+10,sine_550-900psi_10s_period.csv,sine_transfer,all,linear,16,1.3593918733811665,1.5082598504010567
+10,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,linear,16,1.3593918733811665,1.5082598504010567
+10,sine_550-900psi_10s_period.csv,sine_transfer,all,ridge,16,1.3641740424169977,1.514558706879982
+10,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,16,1.3641740424169977,1.514558706879982
+10,sine_550-900psi_10s_period.csv,sine_transfer,all,random_forest,16,1.2074773014820406,1.3711731453256333
+10,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,16,1.2074773014820406,1.3711731453256333
+10,sine_550-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,16,1.221222431806229,1.3899760595901907
+10,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,16,1.221222431806229,1.3899760595901907
+10,sine_300-600psi_30s_period.csv,sine_transfer,all,persistence,63,1.0021269841269842,1.18721673981695
+10,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,persistence,63,1.0021269841269842,1.18721673981695
+10,sine_300-600psi_30s_period.csv,sine_transfer,all,linear,63,1.0273756460391898,1.1780327172111027
+10,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,linear,63,1.0273756460391898,1.1780327172111027
+10,sine_300-600psi_30s_period.csv,sine_transfer,all,ridge,63,1.0281347371646767,1.1797192994376935
+10,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,ridge,63,1.0281347371646767,1.1797192994376935
+10,sine_300-600psi_30s_period.csv,sine_transfer,all,random_forest,63,1.3428459236978911,1.5178617489521742
+10,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,random_forest,63,1.3428459236978911,1.5178617489521742
+10,sine_300-600psi_30s_period.csv,sine_transfer,all,gradient_boosting,63,1.2097845716119204,1.3989904808432865
+10,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,63,1.2097845716119204,1.3989904808432865
+10,sine_350-550psi_30s_period.csv,sine_transfer,all,persistence,33,0.8367575757575756,0.950131617676778
+10,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,persistence,33,0.8367575757575756,0.950131617676778
+10,sine_350-550psi_30s_period.csv,sine_transfer,all,linear,33,0.8382853252629551,1.0174569170937062
+10,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,linear,33,0.8382853252629551,1.0174569170937062
+10,sine_350-550psi_30s_period.csv,sine_transfer,all,ridge,33,0.8384346500516558,1.0169642361363802
+10,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,ridge,33,0.8384346500516558,1.0169642361363802
+10,sine_350-550psi_30s_period.csv,sine_transfer,all,random_forest,33,1.556388014496842,1.661084560288523
+10,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,random_forest,33,1.556388014496842,1.661084560288523
+10,sine_350-550psi_30s_period.csv,sine_transfer,all,gradient_boosting,33,1.4042225655208025,1.5200384533779654
+10,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,33,1.4042225655208025,1.5200384533779654
+10,sine_600-900psi_60s_period.csv,sine_transfer,all,persistence,128,0.7293593749999999,0.8341526295438983
+10,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,128,0.7293593749999999,0.8341526295438983
+10,sine_600-900psi_60s_period.csv,sine_transfer,all,linear,128,0.6724832583176752,0.7677048427641482
+10,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,linear,128,0.6724832583176752,0.7677048427641482
+10,sine_600-900psi_60s_period.csv,sine_transfer,all,ridge,128,0.6722156793980061,0.7674125613855818
+10,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,128,0.6722156793980061,0.7674125613855818
+10,sine_600-900psi_60s_period.csv,sine_transfer,all,random_forest,128,0.6397496662400919,0.7568144066962914
+10,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,128,0.6397496662400919,0.7568144066962914
+10,sine_600-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,128,0.6725876363042822,0.7771259483303194
+10,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,128,0.6725876363042822,0.7771259483303194
+10,sine_600-900psi_10s_period.csv,sine_transfer,all,persistence,17,1.162294117647059,1.3430299589317565
+10,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.162294117647059,1.3430299589317565
+10,sine_600-900psi_10s_period.csv,sine_transfer,all,linear,17,0.9915891234779816,1.152675868127799
+10,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,linear,17,0.9915891234779816,1.152675868127799
+10,sine_600-900psi_10s_period.csv,sine_transfer,all,ridge,17,0.996785950483116,1.15754685231622
+10,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,0.996785950483116,1.15754685231622
+10,sine_600-900psi_10s_period.csv,sine_transfer,all,random_forest,17,0.9516205618819963,1.097292404474285
+10,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,0.9516205618819963,1.097292404474285
+10,sine_600-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,0.9237953168805404,1.0819713222245617
+10,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,0.9237953168805404,1.0819713222245617
+10,sine_500-900psi_10s_period.csv,sine_transfer,all,persistence,17,1.7049411764705884,1.9981277707482306
+10,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,17,1.7049411764705884,1.9981277707482306
+10,sine_500-900psi_10s_period.csv,sine_transfer,all,linear,17,1.4911898755966264,1.7382544416859678
+10,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,linear,17,1.4911898755966264,1.7382544416859678
+10,sine_500-900psi_10s_period.csv,sine_transfer,all,ridge,17,1.4934882306402697,1.7415913102809124
+10,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,17,1.4934882306402697,1.7415913102809124
+10,sine_500-900psi_10s_period.csv,sine_transfer,all,random_forest,17,1.3804652366012662,1.6306837826841378
+10,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,17,1.3804652366012662,1.6306837826841378
+10,sine_500-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,17,1.3389206629574475,1.6118116728852345
+10,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,17,1.3389206629574475,1.6118116728852345
+10,sine_700-900psi_20s_period.csv,sine_transfer,all,persistence,33,0.9603636363636365,1.109167746965756
+10,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,33,0.9603636363636365,1.109167746965756
+10,sine_700-900psi_20s_period.csv,sine_transfer,all,linear,33,0.7950778260446338,0.9343900545414635
+10,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,linear,33,0.7950778260446338,0.9343900545414635
+10,sine_700-900psi_20s_period.csv,sine_transfer,all,ridge,33,0.7958279493888479,0.9349387972226592
+10,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,33,0.7958279493888479,0.9349387972226592
+10,sine_700-900psi_20s_period.csv,sine_transfer,all,random_forest,33,0.7824304879234347,0.9427526963044113
+10,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,33,0.7824304879234347,0.9427526963044113
+10,sine_700-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,33,0.8250798616660104,0.9995642106401947
+10,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,33,0.8250798616660104,0.9995642106401947
+10,sine_500-900psi_60s_period.csv,sine_transfer,all,persistence,128,0.9420312500000001,1.0772119757155505
+10,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,128,0.9420312500000001,1.0772119757155505
+10,sine_500-900psi_60s_period.csv,sine_transfer,all,linear,128,0.8992905457544731,1.0241122619663048
+10,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,linear,128,0.8992905457544731,1.0241122619663048
+10,sine_500-900psi_60s_period.csv,sine_transfer,all,ridge,128,0.8982171048845821,1.0230065415143808
+10,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,128,0.8982171048845821,1.0230065415143808
+10,sine_500-900psi_60s_period.csv,sine_transfer,all,random_forest,128,0.8621260774159838,0.9999168317837106
+10,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,128,0.8621260774159838,0.9999168317837106
+10,sine_500-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,128,0.8436227362435342,0.9695761827681204
+10,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,128,0.8436227362435342,0.9695761827681204
+10,sine_700-900psi_30s_period.csv,sine_transfer,all,persistence,63,0.8969999999999998,1.011753193130382
+10,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,63,0.8969999999999998,1.011753193130382
+10,sine_700-900psi_30s_period.csv,sine_transfer,all,linear,63,0.8000942908772108,0.899399830962137
+10,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,linear,63,0.8000942908772108,0.899399830962137
+10,sine_700-900psi_30s_period.csv,sine_transfer,all,ridge,63,0.7999958511791649,0.8995017053171875
+10,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,63,0.7999958511791649,0.8995017053171875
+10,sine_700-900psi_30s_period.csv,sine_transfer,all,random_forest,63,0.6702499410444402,0.8068272471501071
+10,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,63,0.6702499410444402,0.8068272471501071
+10,sine_700-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,63,0.6909369452574735,0.8209509542593617
+10,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,63,0.6909369452574735,0.8209509542593617
+10,sine_250-650psi_60s_period.csv,sine_transfer,all,persistence,131,0.7136183206106871,0.8919388436229015
+10,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,persistence,131,0.7136183206106871,0.8919388436229015
+10,sine_250-650psi_60s_period.csv,sine_transfer,all,linear,131,0.7416891567406652,0.9097242216580562
+10,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,linear,131,0.7416891567406652,0.9097242216580562
+10,sine_250-650psi_60s_period.csv,sine_transfer,all,ridge,131,0.7421696641633887,0.910044479448247
+10,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,ridge,131,0.7421696641633887,0.910044479448247
+10,sine_250-650psi_60s_period.csv,sine_transfer,all,random_forest,131,1.316027039336246,1.5376956948812928
+10,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,random_forest,131,1.316027039336246,1.5376956948812928
+10,sine_250-650psi_60s_period.csv,sine_transfer,all,gradient_boosting,131,1.1908030313937417,1.4078401820079498
+10,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,131,1.1908030313937417,1.4078401820079498
+10,sine_250-650psi_10s_period.csv,sine_transfer,all,persistence,16,1.0235,1.2132007768708362
+10,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,persistence,16,1.0235,1.2132007768708362
+10,sine_250-650psi_10s_period.csv,sine_transfer,all,linear,16,0.9247245122628047,1.1190890921234815
+10,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,linear,16,0.9247245122628047,1.1190890921234815
+10,sine_250-650psi_10s_period.csv,sine_transfer,all,ridge,16,0.9329028489224178,1.1271405629768307
+10,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,ridge,16,0.9329028489224178,1.1271405629768307
+10,sine_250-650psi_10s_period.csv,sine_transfer,all,random_forest,16,1.2763180644784082,1.5132585742714815
+10,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,random_forest,16,1.2763180644784082,1.5132585742714815
+10,sine_250-650psi_10s_period.csv,sine_transfer,all,gradient_boosting,16,1.1676773348155343,1.3740656022748556
+10,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,16,1.1676773348155343,1.3740656022748556
+30,ramp_dp_300.csv,ramp_holdout,all,persistence,2085,0.9466685851318944,1.323888888452813
+30,ramp_dp_300.csv,ramp_holdout,High Hold,persistence,827,0.9351414752116082,1.3655111962506394
+30,ramp_dp_300.csv,ramp_holdout,Low Hold,persistence,849,0.9439764428739694,1.3787986628402917
+30,ramp_dp_300.csv,ramp_holdout,Ramp Down,persistence,197,0.932243654822335,1.058090004136128
+30,ramp_dp_300.csv,ramp_holdout,Ramp Up,persistence,212,1.015820754716981,1.1445648303802611
+30,ramp_dp_300.csv,ramp_holdout,all,linear,2085,0.9811957989137597,1.1148520947289644
+30,ramp_dp_300.csv,ramp_holdout,High Hold,linear,827,0.9002765010521147,1.141687092593201
+30,ramp_dp_300.csv,ramp_holdout,Low Hold,linear,849,1.0503510749516995,1.0950322044146372
+30,ramp_dp_300.csv,ramp_holdout,Ramp Down,linear,197,1.3968338560039133,1.41602471182142
+30,ramp_dp_300.csv,ramp_holdout,Ramp Up,linear,212,0.6336803872562571,0.6883185921061498
+30,ramp_dp_300.csv,ramp_holdout,all,ridge,2085,0.9809942461098876,1.1146061758648933
+30,ramp_dp_300.csv,ramp_holdout,High Hold,ridge,827,0.9000518749253217,1.1413428738967086
+30,ramp_dp_300.csv,ramp_holdout,Low Hold,ridge,849,1.0500655003550594,1.0947456316165898
+30,ramp_dp_300.csv,ramp_holdout,Ramp Down,ridge,197,1.3967806445629671,1.4159892119515214
+30,ramp_dp_300.csv,ramp_holdout,Ramp Up,ridge,212,0.6337674801675692,0.6885219305192023
+30,ramp_dp_300.csv,ramp_holdout,all,random_forest,2085,0.9320794478991182,1.0552283713986907
+30,ramp_dp_300.csv,ramp_holdout,High Hold,random_forest,827,0.9075592833463466,1.0971352262162062
+30,ramp_dp_300.csv,ramp_holdout,Low Hold,random_forest,849,0.9400756999375043,1.0081453542306003
+30,ramp_dp_300.csv,ramp_holdout,Ramp Down,random_forest,197,1.2324560912725162,1.2880281262358486
+30,ramp_dp_300.csv,ramp_holdout,Ramp Up,random_forest,212,0.7165849165783296,0.8023665480026494
+30,ramp_dp_300.csv,ramp_holdout,all,gradient_boosting,2085,0.9201844479190266,1.058907853116755
+30,ramp_dp_300.csv,ramp_holdout,High Hold,gradient_boosting,827,0.9125839015784691,1.1106835921179838
+30,ramp_dp_300.csv,ramp_holdout,Low Hold,gradient_boosting,849,0.9131424278193514,1.0094467559618183
+30,ramp_dp_300.csv,ramp_holdout,Ramp Down,gradient_boosting,197,1.1843342344291505,1.249993452865788
+30,ramp_dp_300.csv,ramp_holdout,Ramp Up,gradient_boosting,212,0.732575103323606,0.8263160623236014
+30,ramp_dp_400.csv,ramp_holdout,all,persistence,2080,1.2344009615384617,1.743499034876528
+30,ramp_dp_400.csv,ramp_holdout,High Hold,persistence,813,1.2083284132841328,1.78907643995305
+30,ramp_dp_400.csv,ramp_holdout,Low Hold,persistence,835,1.2578730538922156,1.8477504944716858
+30,ramp_dp_400.csv,ramp_holdout,Ramp Down,persistence,213,1.216530516431925,1.3921122381360187
+30,ramp_dp_400.csv,ramp_holdout,Ramp Up,persistence,219,1.2590776255707765,1.4443782944693702
+30,ramp_dp_400.csv,ramp_holdout,all,linear,2080,1.2949594345055502,1.508592101200514
+30,ramp_dp_400.csv,ramp_holdout,High Hold,linear,813,1.1663448769857399,1.548461308526535
+30,ramp_dp_400.csv,ramp_holdout,Low Hold,linear,835,1.4155297765103267,1.4795874652793441
+30,ramp_dp_400.csv,ramp_holdout,Ramp Down,linear,213,1.9465455111676238,1.9722573495334144
+30,ramp_dp_400.csv,ramp_holdout,Ramp Up,linear,219,0.678975714690922,0.76427088119562
+30,ramp_dp_400.csv,ramp_holdout,all,ridge,2080,1.294698283045507,1.5083660952368627
+30,ramp_dp_400.csv,ramp_holdout,High Hold,ridge,813,1.166050953524248,1.5482241498300002
+30,ramp_dp_400.csv,ramp_holdout,Low Hold,ridge,835,1.415283652470434,1.4791818925597904
+30,ramp_dp_400.csv,ramp_holdout,Ramp Down,ridge,213,1.9468969006906676,1.9726252555272648
+30,ramp_dp_400.csv,ramp_holdout,Ramp Up,ridge,219,0.6781831683082926,0.7638874636913072
+30,ramp_dp_400.csv,ramp_holdout,all,random_forest,2080,1.2521204661535597,1.4505818234058436
+30,ramp_dp_400.csv,ramp_holdout,High Hold,random_forest,813,1.142188331331817,1.4940621589854854
+30,ramp_dp_400.csv,ramp_holdout,Low Hold,random_forest,835,1.3552185452024244,1.4227939588226342
+30,ramp_dp_400.csv,ramp_holdout,Ramp Down,random_forest,213,1.7938301616894412,1.826601404874056
+30,ramp_dp_400.csv,ramp_holdout,Ramp Up,random_forest,219,0.7402655093276789,0.8571994243427359
+30,ramp_dp_400.csv,ramp_holdout,all,gradient_boosting,2080,1.229520938248337,1.4293477683246558
+30,ramp_dp_400.csv,ramp_holdout,High Hold,gradient_boosting,813,1.1324176259721073,1.4943796916878624
+30,ramp_dp_400.csv,ramp_holdout,Low Hold,gradient_boosting,835,1.3097159774792388,1.3774786450932626
+30,ramp_dp_400.csv,ramp_holdout,Ramp Down,gradient_boosting,213,1.7141009345829024,1.7563436025769419
+30,ramp_dp_400.csv,ramp_holdout,Ramp Up,gradient_boosting,219,0.812930051962991,0.9376116535205479
+30,sine_500-900psi_20s_period.csv,sine_transfer,all,persistence,27,0.7740000000000001,0.8684665924618069
+30,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,27,0.7740000000000001,0.8684665924618069
+30,sine_500-900psi_20s_period.csv,sine_transfer,all,linear,27,0.9877300410411242,1.175691518781922
+30,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,linear,27,0.9877300410411242,1.175691518781922
+30,sine_500-900psi_20s_period.csv,sine_transfer,all,ridge,27,0.9851608818504005,1.173117961722
+30,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,27,0.9851608818504005,1.173117961722
+30,sine_500-900psi_20s_period.csv,sine_transfer,all,random_forest,27,0.9130351280998732,1.0249709968126628
+30,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,27,0.9130351280998732,1.0249709968126628
+30,sine_500-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,27,0.9840031816590988,1.0759933261996812
+30,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,27,0.9840031816590988,1.0759933261996812
+30,sine_700-900psi_10s_period.csv,sine_transfer,all,persistence,13,0.7496923076923075,0.8619778687146474
+30,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,13,0.7496923076923075,0.8619778687146474
+30,sine_700-900psi_10s_period.csv,sine_transfer,all,linear,13,0.6360580414616268,0.7335872932909084
+30,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,linear,13,0.6360580414616268,0.7335872932909084
+30,sine_700-900psi_10s_period.csv,sine_transfer,all,ridge,13,0.6342913620128644,0.7314913676709094
+30,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,13,0.6342913620128644,0.7314913676709094
+30,sine_700-900psi_10s_period.csv,sine_transfer,all,random_forest,13,0.7300918316424395,0.8474144985174176
+30,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,13,0.7300918316424395,0.8474144985174176
+30,sine_700-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,13,0.8057977232095553,0.9561863445340844
+30,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,13,0.8057977232095553,0.9561863445340844
+30,sine_700-900psi_60s_period.csv,sine_transfer,all,persistence,98,1.0741122448979592,1.1809294203797143
+30,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,98,1.0741122448979592,1.1809294203797143
+30,sine_700-900psi_60s_period.csv,sine_transfer,all,linear,98,0.7010276382374863,0.7743214695622194
+30,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,linear,98,0.7010276382374863,0.7743214695622194
+30,sine_700-900psi_60s_period.csv,sine_transfer,all,ridge,98,0.7007399865576726,0.773858187550147
+30,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,98,0.7007399865576726,0.773858187550147
+30,sine_700-900psi_60s_period.csv,sine_transfer,all,random_forest,98,0.6853461326292649,0.7614586319503476
+30,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,98,0.6853461326292649,0.7614586319503476
+30,sine_700-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,98,0.7009411147922767,0.7973715470359679
+30,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,98,0.7009411147922767,0.7973715470359679
+30,sine_250-650psi_30s_period.csv,sine_transfer,all,persistence,59,0.34459322033898304,0.4234877582125984
+30,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,persistence,59,0.34459322033898304,0.4234877582125984
+30,sine_250-650psi_30s_period.csv,sine_transfer,all,linear,59,1.6715770624538175,1.7816076263306773
+30,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,linear,59,1.6715770624538175,1.7816076263306773
+30,sine_250-650psi_30s_period.csv,sine_transfer,all,ridge,59,1.6681710825191214,1.7776664113420784
+30,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,ridge,59,1.6681710825191214,1.7776664113420784
+30,sine_250-650psi_30s_period.csv,sine_transfer,all,random_forest,59,1.4351499723112981,1.648220110745646
+30,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,random_forest,59,1.4351499723112981,1.648220110745646
+30,sine_250-650psi_30s_period.csv,sine_transfer,all,gradient_boosting,59,1.2200292359916658,1.452225641755853
+30,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,59,1.2200292359916658,1.452225641755853
+30,sine_250-650psi_20s_period.csv,sine_transfer,all,persistence,27,0.5891851851851851,0.7150800007044018
+30,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,persistence,27,0.5891851851851851,0.7150800007044018
+30,sine_250-650psi_20s_period.csv,sine_transfer,all,linear,27,1.5934472478006851,1.7244776863181464
+30,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,linear,27,1.5934472478006851,1.7244776863181464
+30,sine_250-650psi_20s_period.csv,sine_transfer,all,ridge,27,1.5904717507393076,1.7201778775792123
+30,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,ridge,27,1.5904717507393076,1.7201778775792123
+30,sine_250-650psi_20s_period.csv,sine_transfer,all,random_forest,27,1.4509917151209069,1.6411271672063934
+30,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,random_forest,27,1.4509917151209069,1.6411271672063934
+30,sine_250-650psi_20s_period.csv,sine_transfer,all,gradient_boosting,27,1.105844794125097,1.3079092929706575
+30,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,27,1.105844794125097,1.3079092929706575
+30,sine_500-900psi_30s_period.csv,sine_transfer,all,persistence,64,0.4573125,0.5769065673919824
+30,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,64,0.4573125,0.5769065673919824
+30,sine_500-900psi_30s_period.csv,sine_transfer,all,linear,64,0.8290537915074929,0.9953241867784177
+30,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,linear,64,0.8290537915074929,0.9953241867784177
+30,sine_500-900psi_30s_period.csv,sine_transfer,all,ridge,64,0.8281672507331848,0.9942323663638949
+30,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,64,0.8281672507331848,0.9942323663638949
+30,sine_500-900psi_30s_period.csv,sine_transfer,all,random_forest,64,0.8706296104725525,0.9937137977454663
+30,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,64,0.8706296104725525,0.9937137977454663
+30,sine_500-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,64,0.8095144507388208,0.911665829684364
+30,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,64,0.8095144507388208,0.911665829684364
+30,sine_300-600psi_10s_period.csv,sine_transfer,all,persistence,12,0.6784166666666668,0.8402924590085684
+30,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,persistence,12,0.6784166666666668,0.8402924590085684
+30,sine_300-600psi_10s_period.csv,sine_transfer,all,linear,12,1.7779134830107013,1.9031683067440677
+30,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,linear,12,1.7779134830107013,1.9031683067440677
+30,sine_300-600psi_10s_period.csv,sine_transfer,all,ridge,12,1.7743145452077644,1.8984466353040592
+30,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,ridge,12,1.7743145452077644,1.8984466353040592
+30,sine_300-600psi_10s_period.csv,sine_transfer,all,random_forest,12,1.5987831044138316,1.7453799130790786
+30,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,random_forest,12,1.5987831044138316,1.7453799130790786
+30,sine_300-600psi_10s_period.csv,sine_transfer,all,gradient_boosting,12,1.2145003282469171,1.398969743042385
+30,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,12,1.2145003282469171,1.398969743042385
+30,sine_300-600psi_60s_period.csv,sine_transfer,all,persistence,122,1.2309836065573767,1.3517940598803755
+30,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,persistence,122,1.2309836065573767,1.3517940598803755
+30,sine_300-600psi_60s_period.csv,sine_transfer,all,linear,122,1.803866734814485,2.0229695599508823
+30,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,linear,122,1.803866734814485,2.0229695599508823
+30,sine_300-600psi_60s_period.csv,sine_transfer,all,ridge,122,1.8005231499806482,2.0207586476597643
+30,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,ridge,122,1.8005231499806482,2.0207586476597643
+30,sine_300-600psi_60s_period.csv,sine_transfer,all,random_forest,122,1.6096422043741239,1.7662769241285545
+30,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,random_forest,122,1.6096422043741239,1.7662769241285545
+30,sine_300-600psi_60s_period.csv,sine_transfer,all,gradient_boosting,122,1.3782753733172872,1.5655983236002842
+30,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,122,1.3782753733172872,1.5655983236002842
+30,sine_350-550psi_60s_period.csv,sine_transfer,all,persistence,119,0.9949159663865547,1.0998527288733178
+30,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,persistence,119,0.9949159663865547,1.0998527288733178
+30,sine_350-550psi_60s_period.csv,sine_transfer,all,linear,119,1.942639296424553,2.0689846786030284
+30,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,linear,119,1.942639296424553,2.0689846786030284
+30,sine_350-550psi_60s_period.csv,sine_transfer,all,ridge,119,1.9392081307174043,2.066198635201699
+30,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,ridge,119,1.9392081307174043,2.066198635201699
+30,sine_350-550psi_60s_period.csv,sine_transfer,all,random_forest,119,1.7720918942834705,1.8583187809703094
+30,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,random_forest,119,1.7720918942834705,1.8583187809703094
+30,sine_350-550psi_60s_period.csv,sine_transfer,all,gradient_boosting,119,1.4890446701933515,1.5972381036645413
+30,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,119,1.4890446701933515,1.5972381036645413
+30,sine_600-900psi_30s_period.csv,sine_transfer,all,persistence,59,0.34010169491525427,0.42245128091386197
+30,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,59,0.34010169491525427,0.42245128091386197
+30,sine_600-900psi_30s_period.csv,sine_transfer,all,linear,59,0.6260984752946215,0.7434872010133696
+30,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,linear,59,0.6260984752946215,0.7434872010133696
+30,sine_600-900psi_30s_period.csv,sine_transfer,all,ridge,59,0.6252838492626036,0.7423753392267719
+30,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,59,0.6252838492626036,0.7423753392267719
+30,sine_600-900psi_30s_period.csv,sine_transfer,all,random_forest,59,0.5029029594955321,0.5940120763592818
+30,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,59,0.5029029594955321,0.5940120763592818
+30,sine_600-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,59,0.46715376665487507,0.5822342461305853
+30,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,59,0.46715376665487507,0.5822342461305853
+30,sine_600-900psi_20s_period.csv,sine_transfer,all,persistence,29,0.6313103448275862,0.7621017218736345
+30,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,29,0.6313103448275862,0.7621017218736345
+30,sine_600-900psi_20s_period.csv,sine_transfer,all,linear,29,0.711284676584228,0.8329709248342574
+30,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,linear,29,0.711284676584228,0.8329709248342574
+30,sine_600-900psi_20s_period.csv,sine_transfer,all,ridge,29,0.7095494933668098,0.8307853944337217
+30,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,29,0.7095494933668098,0.8307853944337217
+30,sine_600-900psi_20s_period.csv,sine_transfer,all,random_forest,29,0.6606534562059326,0.7550065465973523
+30,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,29,0.6606534562059326,0.7550065465973523
+30,sine_600-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,29,0.6564956387240053,0.7258749999843084
+30,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,29,0.6564956387240053,0.7258749999843084
+30,sine_300-600psi_20s_period.csv,sine_transfer,all,persistence,27,0.5757777777777777,0.6752547393117377
+30,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,persistence,27,0.5757777777777777,0.6752547393117377
+30,sine_300-600psi_20s_period.csv,sine_transfer,all,linear,27,1.7686515240792997,1.881803108022855
+30,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,linear,27,1.7686515240792997,1.881803108022855
+30,sine_300-600psi_20s_period.csv,sine_transfer,all,ridge,27,1.7648820800584264,1.8775687975830024
+30,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,ridge,27,1.7648820800584264,1.8775687975830024
+30,sine_300-600psi_20s_period.csv,sine_transfer,all,random_forest,27,1.527634438961486,1.700659512012884
+30,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,random_forest,27,1.527634438961486,1.700659512012884
+30,sine_300-600psi_20s_period.csv,sine_transfer,all,gradient_boosting,27,1.230988821658588,1.4277347472038784
+30,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,27,1.230988821658588,1.4277347472038784
+30,sine_550-900psi_10s_period.csv,sine_transfer,all,persistence,12,1.3326666666666667,1.4592683669108524
+30,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,12,1.3326666666666667,1.4592683669108524
+30,sine_550-900psi_10s_period.csv,sine_transfer,all,linear,12,1.143385181361883,1.3536415338346022
+30,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,linear,12,1.143385181361883,1.3536415338346022
+30,sine_550-900psi_10s_period.csv,sine_transfer,all,ridge,12,1.1403108706602414,1.3507927674212898
+30,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,12,1.1403108706602414,1.3507927674212898
+30,sine_550-900psi_10s_period.csv,sine_transfer,all,random_forest,12,0.9981937862400775,1.2241121199378655
+30,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,12,0.9981937862400775,1.2241121199378655
+30,sine_550-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,12,1.0382458395826435,1.1919090040618976
+30,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,12,1.0382458395826435,1.1919090040618976
+30,sine_300-600psi_30s_period.csv,sine_transfer,all,persistence,59,0.38669491525423727,0.5832996874881118
+30,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,persistence,59,0.38669491525423727,0.5832996874881118
+30,sine_300-600psi_30s_period.csv,sine_transfer,all,linear,59,1.8045718913864495,1.892244291628958
+30,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,linear,59,1.8045718913864495,1.892244291628958
+30,sine_300-600psi_30s_period.csv,sine_transfer,all,ridge,59,1.8017893051326508,1.8889127941470771
+30,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,ridge,59,1.8017893051326508,1.8889127941470771
+30,sine_300-600psi_30s_period.csv,sine_transfer,all,random_forest,59,1.5809296741370824,1.7396329774817791
+30,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,random_forest,59,1.5809296741370824,1.7396329774817791
+30,sine_300-600psi_30s_period.csv,sine_transfer,all,gradient_boosting,59,1.3584030941297904,1.5496105311111217
+30,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,59,1.3584030941297904,1.5496105311111217
+30,sine_350-550psi_30s_period.csv,sine_transfer,all,persistence,29,0.25372413793103443,0.3452216679178756
+30,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,persistence,29,0.25372413793103443,0.3452216679178756
+30,sine_350-550psi_30s_period.csv,sine_transfer,all,linear,29,1.987810272828188,2.037385055824042
+30,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,linear,29,1.987810272828188,2.037385055824042
+30,sine_350-550psi_30s_period.csv,sine_transfer,all,ridge,29,1.9842503398079596,2.0335463309864763
+30,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,ridge,29,1.9842503398079596,2.0335463309864763
+30,sine_350-550psi_30s_period.csv,sine_transfer,all,random_forest,29,1.79197969638492,1.8831585846452599
+30,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,random_forest,29,1.79197969638492,1.8831585846452599
+30,sine_350-550psi_30s_period.csv,sine_transfer,all,gradient_boosting,29,1.5381820564681232,1.6409466333102423
+30,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,29,1.5381820564681232,1.6409466333102423
+30,sine_600-900psi_60s_period.csv,sine_transfer,all,persistence,124,1.5262983870967743,1.7079668138159985
+30,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,124,1.5262983870967743,1.7079668138159985
+30,sine_600-900psi_60s_period.csv,sine_transfer,all,linear,124,1.0144416053385996,1.1502681549363902
+30,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,linear,124,1.0144416053385996,1.1502681549363902
+30,sine_600-900psi_60s_period.csv,sine_transfer,all,ridge,124,1.0145679311887161,1.1501507997782157
+30,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,124,1.0145679311887161,1.1501507997782157
+30,sine_600-900psi_60s_period.csv,sine_transfer,all,random_forest,124,1.153757814234529,1.2713232147503333
+30,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,124,1.153757814234529,1.2713232147503333
+30,sine_600-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,124,1.200235587619259,1.3326174739670142
+30,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,124,1.200235587619259,1.3326174739670142
+30,sine_600-900psi_10s_period.csv,sine_transfer,all,persistence,13,1.064769230769231,1.1644475745374516
+30,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,13,1.064769230769231,1.1644475745374516
+30,sine_600-900psi_10s_period.csv,sine_transfer,all,linear,13,0.851784477955962,0.9795789838062556
+30,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,linear,13,0.851784477955962,0.9795789838062556
+30,sine_600-900psi_10s_period.csv,sine_transfer,all,ridge,13,0.8486020905538788,0.9770844840538329
+30,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,13,0.8486020905538788,0.9770844840538329
+30,sine_600-900psi_10s_period.csv,sine_transfer,all,random_forest,13,0.8613015242119972,0.9625343431612725
+30,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,13,0.8613015242119972,0.9625343431612725
+30,sine_600-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,13,0.9457000984314228,1.068755651700551
+30,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,13,0.9457000984314228,1.068755651700551
+30,sine_500-900psi_10s_period.csv,sine_transfer,all,persistence,13,1.3660769230769227,1.5329639716775922
+30,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,13,1.3660769230769227,1.5329639716775922
+30,sine_500-900psi_10s_period.csv,sine_transfer,all,linear,13,1.3429504882882881,1.46430974410738
+30,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,linear,13,1.3429504882882881,1.46430974410738
+30,sine_500-900psi_10s_period.csv,sine_transfer,all,ridge,13,1.3401299854178872,1.461639114697827
+30,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,13,1.3401299854178872,1.461639114697827
+30,sine_500-900psi_10s_period.csv,sine_transfer,all,random_forest,13,1.2477803526245326,1.332464089203514
+30,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,13,1.2477803526245326,1.332464089203514
+30,sine_500-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,13,1.2266245272031158,1.3498444055918954
+30,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,13,1.2266245272031158,1.3498444055918954
+30,sine_700-900psi_20s_period.csv,sine_transfer,all,persistence,29,0.40262068965517234,0.4607868831945392
+30,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,29,0.40262068965517234,0.4607868831945392
+30,sine_700-900psi_20s_period.csv,sine_transfer,all,linear,29,0.46402724260504014,0.5327258011571602
+30,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,linear,29,0.46402724260504014,0.5327258011571602
+30,sine_700-900psi_20s_period.csv,sine_transfer,all,ridge,29,0.4634279183175397,0.5316616166082643
+30,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,29,0.4634279183175397,0.5316616166082643
+30,sine_700-900psi_20s_period.csv,sine_transfer,all,random_forest,29,0.44490528657880607,0.518579030432987
+30,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,29,0.44490528657880607,0.518579030432987
+30,sine_700-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,29,0.4547439829558225,0.529895075724
+30,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,29,0.4547439829558225,0.529895075724
+30,sine_500-900psi_60s_period.csv,sine_transfer,all,persistence,124,2.0000322580645165,2.24511808368233
+30,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,124,2.0000322580645165,2.24511808368233
+30,sine_500-900psi_60s_period.csv,sine_transfer,all,linear,124,1.3396056481029686,1.5497772011601314
+30,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,linear,124,1.3396056481029686,1.5497772011601314
+30,sine_500-900psi_60s_period.csv,sine_transfer,all,ridge,124,1.3401848016988627,1.550114495231343
+30,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,124,1.3401848016988627,1.550114495231343
+30,sine_500-900psi_60s_period.csv,sine_transfer,all,random_forest,124,1.3013807952091798,1.4724555823622365
+30,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,124,1.3013807952091798,1.4724555823622365
+30,sine_500-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,124,1.4147027696509473,1.5826787288742425
+30,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,124,1.4147027696509473,1.5826787288742425
+30,sine_700-900psi_30s_period.csv,sine_transfer,all,persistence,59,0.2329152542372881,0.29873722935615143
+30,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,59,0.2329152542372881,0.29873722935615143
+30,sine_700-900psi_30s_period.csv,sine_transfer,all,linear,59,0.4100490471739224,0.4692785281843679
+30,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,linear,59,0.4100490471739224,0.4692785281843679
+30,sine_700-900psi_30s_period.csv,sine_transfer,all,ridge,59,0.40999597607898536,0.46897583508059726
+30,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,59,0.40999597607898536,0.46897583508059726
+30,sine_700-900psi_30s_period.csv,sine_transfer,all,random_forest,59,0.4648746064393725,0.5631290651027169
+30,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,59,0.4648746064393725,0.5631290651027169
+30,sine_700-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,59,0.4727889533925632,0.5814314794084379
+30,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,59,0.4727889533925632,0.5814314794084379
+30,sine_250-650psi_60s_period.csv,sine_transfer,all,persistence,127,1.4663070866141734,1.5588559680528085
+30,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,persistence,127,1.4663070866141734,1.5588559680528085
+30,sine_250-650psi_60s_period.csv,sine_transfer,all,linear,127,1.7215582055046665,2.0194775340124447
+30,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,linear,127,1.7215582055046665,2.0194775340124447
+30,sine_250-650psi_60s_period.csv,sine_transfer,all,ridge,127,1.7182042423923056,2.0178618522312557
+30,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,ridge,127,1.7182042423923056,2.0178618522312557
+30,sine_250-650psi_60s_period.csv,sine_transfer,all,random_forest,127,1.5223673890828935,1.7379145959752815
+30,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,random_forest,127,1.5223673890828935,1.7379145959752815
+30,sine_250-650psi_60s_period.csv,sine_transfer,all,gradient_boosting,127,1.2958525077376402,1.5436779736115234
+30,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,127,1.2958525077376402,1.5436779736115234
+30,sine_250-650psi_10s_period.csv,sine_transfer,all,persistence,12,1.0185833333333332,1.1788416277572376
+30,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,persistence,12,1.0185833333333332,1.1788416277572376
+30,sine_250-650psi_10s_period.csv,sine_transfer,all,linear,12,1.6491516944756244,1.8813905535798778
+30,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,linear,12,1.6491516944756244,1.8813905535798778
+30,sine_250-650psi_10s_period.csv,sine_transfer,all,ridge,12,1.6451333510502655,1.8764681728243837
+30,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,ridge,12,1.6451333510502655,1.8764681728243837
+30,sine_250-650psi_10s_period.csv,sine_transfer,all,random_forest,12,1.400395522121852,1.6471086407578612
+30,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,random_forest,12,1.400395522121852,1.6471086407578612
+30,sine_250-650psi_10s_period.csv,sine_transfer,all,gradient_boosting,12,1.256953283807128,1.4976263225277753
+30,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,12,1.256953283807128,1.4976263225277753
+60,ramp_dp_300.csv,ramp_holdout,all,persistence,2043,1.821962310327949,1.9614280617971902
+60,ramp_dp_300.csv,ramp_holdout,High Hold,persistence,790,1.9972025316455695,2.0951756749401134
+60,ramp_dp_300.csv,ramp_holdout,Low Hold,persistence,849,1.997819787985866,2.10094670763341
+60,ramp_dp_300.csv,ramp_holdout,Ramp Down,persistence,192,1.05753125,1.2088478028340321
+60,ramp_dp_300.csv,ramp_holdout,Ramp Up,persistence,212,1.157,1.310119863449056
+60,ramp_dp_300.csv,ramp_holdout,all,linear,2043,0.9334082827806165,1.1585404174803309
+60,ramp_dp_300.csv,ramp_holdout,High Hold,linear,790,1.1842547682170013,1.259647027341554
+60,ramp_dp_300.csv,ramp_holdout,Low Hold,linear,849,0.6006204489520384,0.8826292311363586
+60,ramp_dp_300.csv,ramp_holdout,Ramp Down,linear,192,1.9842466414363606,2.010990745440128
+60,ramp_dp_300.csv,ramp_holdout,Ramp Up,linear,212,0.37966857789295777,0.4894231505208862
+60,ramp_dp_300.csv,ramp_holdout,all,ridge,2043,0.9328341194667277,1.1581519419250619
+60,ramp_dp_300.csv,ramp_holdout,High Hold,ridge,790,1.1841276260212352,1.2594956096440468
+60,ramp_dp_300.csv,ramp_holdout,Low Hold,ridge,849,0.5994056531616637,0.8817964187571432
+60,ramp_dp_300.csv,ramp_holdout,Ramp Down,ridge,192,1.9838585658921464,2.010549732961399
+60,ramp_dp_300.csv,ramp_holdout,Ramp Up,ridge,212,0.3798256477745474,0.48966767990850796
+60,ramp_dp_300.csv,ramp_holdout,all,random_forest,2043,0.990835586490776,1.0635659357079414
+60,ramp_dp_300.csv,ramp_holdout,High Hold,random_forest,790,0.9119947205073873,0.9822846143683241
+60,ramp_dp_300.csv,ramp_holdout,Low Hold,random_forest,849,1.0222497950913518,1.077221182555127
+60,ramp_dp_300.csv,ramp_holdout,Ramp Down,random_forest,192,1.373727555397864,1.4263898187050066
+60,ramp_dp_300.csv,ramp_holdout,Ramp Up,random_forest,212,0.8120542798626039,0.9030939155556534
+60,ramp_dp_300.csv,ramp_holdout,all,gradient_boosting,2043,0.94260089312001,1.0224192837424781
+60,ramp_dp_300.csv,ramp_holdout,High Hold,gradient_boosting,790,0.9128369550720994,0.984873835101325
+60,ramp_dp_300.csv,ramp_holdout,Low Hold,gradient_boosting,849,0.9063147935724867,0.9690275598000235
+60,ramp_dp_300.csv,ramp_holdout,Ramp Down,gradient_boosting,192,1.4439896814183246,1.4936875033463166
+60,ramp_dp_300.csv,ramp_holdout,Ramp Up,gradient_boosting,212,0.7447412809521821,0.8234641349203408
+60,ramp_dp_400.csv,ramp_holdout,all,persistence,2038,2.390766437684004,2.5799372861355643
+60,ramp_dp_400.csv,ramp_holdout,High Hold,persistence,777,2.6234157014157016,2.754099606677406
+60,ramp_dp_400.csv,ramp_holdout,Low Hold,persistence,835,2.674966467065868,2.7987990844235426
+60,ramp_dp_400.csv,ramp_holdout,Ramp Down,persistence,207,1.3960966183574877,1.614561527949998
+60,ramp_dp_400.csv,ramp_holdout,Ramp Up,persistence,219,1.4219132420091325,1.642880454328498
+60,ramp_dp_400.csv,ramp_holdout,all,linear,2038,1.4494098674711506,1.731473473916729
+60,ramp_dp_400.csv,ramp_holdout,High Hold,linear,777,1.7904155503462957,1.9041885066266306
+60,ramp_dp_400.csv,ramp_holdout,Low Hold,linear,835,1.0504641002999802,1.3379441471371074
+60,ramp_dp_400.csv,ramp_holdout,Ramp Down,linear,207,2.841646142303014,2.879975448377681
+60,ramp_dp_400.csv,ramp_holdout,Ramp Up,linear,219,0.4446856259357359,0.6079147389116428
+60,ramp_dp_400.csv,ramp_holdout,all,ridge,2038,1.448663560538561,1.731026919560354
+60,ramp_dp_400.csv,ramp_holdout,High Hold,ridge,777,1.7904787602817283,1.9041962117251376
+60,ramp_dp_400.csv,ramp_holdout,Low Hold,ridge,835,1.0487369099839023,1.3366692581617594
+60,ramp_dp_400.csv,ramp_holdout,Ramp Down,ridge,207,2.841609085568382,2.8798564715123116
+60,ramp_dp_400.csv,ramp_holdout,Ramp Up,ridge,219,0.44413670817110024,0.6072200070225262
+60,ramp_dp_400.csv,ramp_holdout,all,random_forest,2038,1.320013744715069,1.4502639611254977
+60,ramp_dp_400.csv,ramp_holdout,High Hold,random_forest,777,1.52528425592538,1.6302068626179134
+60,ramp_dp_400.csv,ramp_holdout,Low Hold,random_forest,835,1.0910357453145776,1.1560513689762664
+60,ramp_dp_400.csv,ramp_holdout,Ramp Down,random_forest,207,2.0992659847606365,2.151992982999421
+60,ramp_dp_400.csv,ramp_holdout,Ramp Up,random_forest,219,0.7282157017907137,0.8191427673059083
+60,ramp_dp_400.csv,ramp_holdout,all,gradient_boosting,2038,1.270708802540229,1.4112417215670139
+60,ramp_dp_400.csv,ramp_holdout,High Hold,gradient_boosting,777,1.5193941746222346,1.62395836693322
+60,ramp_dp_400.csv,ramp_holdout,Low Hold,gradient_boosting,835,0.9685581386142815,1.040888888837716
+60,ramp_dp_400.csv,ramp_holdout,Ramp Down,gradient_boosting,207,2.081901093486794,2.1370381867095
+60,ramp_dp_400.csv,ramp_holdout,Ramp Up,gradient_boosting,219,0.7736789671270287,0.8539881755113329
+60,sine_500-900psi_20s_period.csv,sine_transfer,all,persistence,21,1.3664761904761904,1.5497421598139358
+60,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,21,1.3664761904761904,1.5497421598139358
+60,sine_500-900psi_20s_period.csv,sine_transfer,all,linear,21,1.7139881054036425,2.0834295207207565
+60,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,linear,21,1.7139881054036425,2.0834295207207565
+60,sine_500-900psi_20s_period.csv,sine_transfer,all,ridge,21,1.712569684617566,2.0817985329635507
+60,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,21,1.712569684617566,2.0817985329635507
+60,sine_500-900psi_20s_period.csv,sine_transfer,all,random_forest,21,1.2312522793653977,1.4703255589285233
+60,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,21,1.2312522793653977,1.4703255589285233
+60,sine_500-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,21,1.2253568301193976,1.4253541104694785
+60,sine_500-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,21,1.2253568301193976,1.4253541104694785
+60,sine_700-900psi_10s_period.csv,sine_transfer,all,persistence,7,0.9962857142857144,1.1207865860316901
+60,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,7,0.9962857142857144,1.1207865860316901
+60,sine_700-900psi_10s_period.csv,sine_transfer,all,linear,7,0.6351167237471452,0.7121226278049879
+60,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,linear,7,0.6351167237471452,0.7121226278049879
+60,sine_700-900psi_10s_period.csv,sine_transfer,all,ridge,7,0.6352185602110032,0.7118874091389178
+60,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,7,0.6352185602110032,0.7118874091389178
+60,sine_700-900psi_10s_period.csv,sine_transfer,all,random_forest,7,0.7147650921421389,1.0064854911350247
+60,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,7,0.7147650921421389,1.0064854911350247
+60,sine_700-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,7,0.677020269374894,0.9378927637359256
+60,sine_700-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,7,0.677020269374894,0.9378927637359256
+60,sine_700-900psi_60s_period.csv,sine_transfer,all,persistence,92,0.22494565217391307,0.30098618702958563
+60,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,92,0.22494565217391307,0.30098618702958563
+60,sine_700-900psi_60s_period.csv,sine_transfer,all,linear,92,0.7883580657982049,0.8808853093917868
+60,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,linear,92,0.7883580657982049,0.8808853093917868
+60,sine_700-900psi_60s_period.csv,sine_transfer,all,ridge,92,0.7880781836522064,0.8803891536170924
+60,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,92,0.7880781836522064,0.8803891536170924
+60,sine_700-900psi_60s_period.csv,sine_transfer,all,random_forest,92,0.7096426919428559,0.8760640544025871
+60,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,92,0.7096426919428559,0.8760640544025871
+60,sine_700-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,92,0.7242877064173187,0.8844228344531293
+60,sine_700-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,92,0.7242877064173187,0.8844228344531293
+60,sine_250-650psi_30s_period.csv,sine_transfer,all,persistence,53,0.5809622641509434,0.6788055964234894
+60,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,persistence,53,0.5809622641509434,0.6788055964234894
+60,sine_250-650psi_30s_period.csv,sine_transfer,all,linear,53,3.9290044700947497,4.152613876573098
+60,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,linear,53,3.9290044700947497,4.152613876573098
+60,sine_250-650psi_30s_period.csv,sine_transfer,all,ridge,53,3.925052591596591,4.148289546132979
+60,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,ridge,53,3.925052591596591,4.148289546132979
+60,sine_250-650psi_30s_period.csv,sine_transfer,all,random_forest,53,1.641202960055954,1.8358307395791522
+60,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,random_forest,53,1.641202960055954,1.8358307395791522
+60,sine_250-650psi_30s_period.csv,sine_transfer,all,gradient_boosting,53,1.5616545759685883,1.7460845980392732
+60,sine_250-650psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,53,1.5616545759685883,1.7460845980392732
+60,sine_250-650psi_20s_period.csv,sine_transfer,all,persistence,21,0.9745714285714286,1.151967096090939
+60,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,persistence,21,0.9745714285714286,1.151967096090939
+60,sine_250-650psi_20s_period.csv,sine_transfer,all,linear,21,3.8557189160327696,4.0466539323689155
+60,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,linear,21,3.8557189160327696,4.0466539323689155
+60,sine_250-650psi_20s_period.csv,sine_transfer,all,ridge,21,3.8518720410032654,4.042409700041801
+60,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,ridge,21,3.8518720410032654,4.042409700041801
+60,sine_250-650psi_20s_period.csv,sine_transfer,all,random_forest,21,1.5673639153608299,1.7978691338433097
+60,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,random_forest,21,1.5673639153608299,1.7978691338433097
+60,sine_250-650psi_20s_period.csv,sine_transfer,all,gradient_boosting,21,1.598762020373791,1.8185324724373024
+60,sine_250-650psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,21,1.598762020373791,1.8185324724373024
+60,sine_500-900psi_30s_period.csv,sine_transfer,all,persistence,58,0.738603448275862,0.8420329156478877
+60,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,58,0.738603448275862,0.8420329156478877
+60,sine_500-900psi_30s_period.csv,sine_transfer,all,linear,58,1.6300605176630938,1.9880973277461476
+60,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,linear,58,1.6300605176630938,1.9880973277461476
+60,sine_500-900psi_30s_period.csv,sine_transfer,all,ridge,58,1.6290079607507832,1.9867204860726553
+60,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,58,1.6290079607507832,1.9867204860726553
+60,sine_500-900psi_30s_period.csv,sine_transfer,all,random_forest,58,0.9977763858099852,1.1770867719456664
+60,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,58,0.9977763858099852,1.1770867719456664
+60,sine_500-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,58,0.9879654459258288,1.1684250871051913
+60,sine_500-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,58,0.9879654459258288,1.1684250871051913
+60,sine_300-600psi_10s_period.csv,sine_transfer,all,persistence,6,1.1095,1.3371176088886123
+60,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,persistence,6,1.1095,1.3371176088886123
+60,sine_300-600psi_10s_period.csv,sine_transfer,all,linear,6,3.971770443729063,4.030702627090249
+60,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,linear,6,3.971770443729063,4.030702627090249
+60,sine_300-600psi_10s_period.csv,sine_transfer,all,ridge,6,3.970363214243866,4.029083603387105
+60,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,ridge,6,3.970363214243866,4.029083603387105
+60,sine_300-600psi_10s_period.csv,sine_transfer,all,random_forest,6,1.771651789272088,1.930592210865157
+60,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,random_forest,6,1.771651789272088,1.930592210865157
+60,sine_300-600psi_10s_period.csv,sine_transfer,all,gradient_boosting,6,1.7624108595389458,1.918907305503198
+60,sine_300-600psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,6,1.7624108595389458,1.918907305503198
+60,sine_300-600psi_60s_period.csv,sine_transfer,all,persistence,116,0.35871551724137934,0.6138870852593951
+60,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,persistence,116,0.35871551724137934,0.6138870852593951
+60,sine_300-600psi_60s_period.csv,sine_transfer,all,linear,116,4.092724904732584,4.244277014359778
+60,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,linear,116,4.092724904732584,4.244277014359778
+60,sine_300-600psi_60s_period.csv,sine_transfer,all,ridge,116,4.08963660382238,4.240993479744616
+60,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,ridge,116,4.08963660382238,4.240993479744616
+60,sine_300-600psi_60s_period.csv,sine_transfer,all,random_forest,116,1.8049139696447345,1.9508782835952745
+60,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,random_forest,116,1.8049139696447345,1.9508782835952745
+60,sine_300-600psi_60s_period.csv,sine_transfer,all,gradient_boosting,116,1.730807626756442,1.883764142587161
+60,sine_300-600psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,116,1.730807626756442,1.883764142587161
+60,sine_350-550psi_60s_period.csv,sine_transfer,all,persistence,113,0.20096460176991154,0.27595515539234017
+60,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,persistence,113,0.20096460176991154,0.27595515539234017
+60,sine_350-550psi_60s_period.csv,sine_transfer,all,linear,113,4.230781085997194,4.312065719501918
+60,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,linear,113,4.230781085997194,4.312065719501918
+60,sine_350-550psi_60s_period.csv,sine_transfer,all,ridge,113,4.228210139102285,4.309473568220864
+60,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,ridge,113,4.228210139102285,4.309473568220864
+60,sine_350-550psi_60s_period.csv,sine_transfer,all,random_forest,113,1.9444025315759994,2.0239722714482427
+60,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,random_forest,113,1.9444025315759994,2.0239722714482427
+60,sine_350-550psi_60s_period.csv,sine_transfer,all,gradient_boosting,113,1.8766448501283914,1.9550696424436562
+60,sine_350-550psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,113,1.8766448501283914,1.9550696424436562
+60,sine_600-900psi_30s_period.csv,sine_transfer,all,persistence,53,0.5634716981132075,0.6334004962732862
+60,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,53,0.5634716981132075,0.6334004962732862
+60,sine_600-900psi_30s_period.csv,sine_transfer,all,linear,53,1.2144878646074657,1.4432298202105414
+60,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,linear,53,1.2144878646074657,1.4432298202105414
+60,sine_600-900psi_30s_period.csv,sine_transfer,all,ridge,53,1.213922528676632,1.4422494334566727
+60,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,53,1.213922528676632,1.4422494334566727
+60,sine_600-900psi_30s_period.csv,sine_transfer,all,random_forest,53,0.6863181493415745,0.8103831506579687
+60,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,53,0.6863181493415745,0.8103831506579687
+60,sine_600-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,53,0.6843696608679247,0.802593660329954
+60,sine_600-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,53,0.6843696608679247,0.802593660329954
+60,sine_600-900psi_20s_period.csv,sine_transfer,all,persistence,23,1.0871304347826087,1.195979969295691
+60,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,23,1.0871304347826087,1.195979969295691
+60,sine_600-900psi_20s_period.csv,sine_transfer,all,linear,23,1.1172478746374936,1.3648206655473816
+60,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,linear,23,1.1172478746374936,1.3648206655473816
+60,sine_600-900psi_20s_period.csv,sine_transfer,all,ridge,23,1.1162683419760182,1.3633130517952694
+60,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,23,1.1162683419760182,1.3633130517952694
+60,sine_600-900psi_20s_period.csv,sine_transfer,all,random_forest,23,0.829182993003274,0.9817077885658648
+60,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,23,0.829182993003274,0.9817077885658648
+60,sine_600-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,23,0.8385668206374577,0.9780381348151648
+60,sine_600-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,23,0.8385668206374577,0.9780381348151648
+60,sine_300-600psi_20s_period.csv,sine_transfer,all,persistence,21,0.8202857142857143,0.9807160163686044
+60,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,persistence,21,0.8202857142857143,0.9807160163686044
+60,sine_300-600psi_20s_period.csv,sine_transfer,all,linear,21,4.097146675850736,4.218174588060845
+60,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,linear,21,4.097146675850736,4.218174588060845
+60,sine_300-600psi_20s_period.csv,sine_transfer,all,ridge,21,4.093711557780905,4.214540816564265
+60,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,ridge,21,4.093711557780905,4.214540816564265
+60,sine_300-600psi_20s_period.csv,sine_transfer,all,random_forest,21,1.823787649162199,1.9731122283252154
+60,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,random_forest,21,1.823787649162199,1.9731122283252154
+60,sine_300-600psi_20s_period.csv,sine_transfer,all,gradient_boosting,21,1.7284651454544988,1.8853147585701018
+60,sine_300-600psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,21,1.7284651454544988,1.8853147585701018
+60,sine_550-900psi_10s_period.csv,sine_transfer,all,persistence,6,1.3083333333333333,1.7463355920326427
+60,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,6,1.3083333333333333,1.7463355920326427
+60,sine_550-900psi_10s_period.csv,sine_transfer,all,linear,6,1.2152134900563245,1.4492273832550386
+60,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,linear,6,1.2152134900563245,1.4492273832550386
+60,sine_550-900psi_10s_period.csv,sine_transfer,all,ridge,6,1.2136079243945392,1.4473296759958512
+60,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,6,1.2136079243945392,1.4473296759958512
+60,sine_550-900psi_10s_period.csv,sine_transfer,all,random_forest,6,1.1026063524497665,1.4456186104269122
+60,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,6,1.1026063524497665,1.4456186104269122
+60,sine_550-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,6,1.0755701073745143,1.420639931491947
+60,sine_550-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,6,1.0755701073745143,1.420639931491947
+60,sine_300-600psi_30s_period.csv,sine_transfer,all,persistence,53,0.5673018867924529,0.8019244188730668
+60,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,persistence,53,0.5673018867924529,0.8019244188730668
+60,sine_300-600psi_30s_period.csv,sine_transfer,all,linear,53,4.037304394528787,4.184942846486693
+60,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,linear,53,4.037304394528787,4.184942846486693
+60,sine_300-600psi_30s_period.csv,sine_transfer,all,ridge,53,4.03399725474912,4.181434907304053
+60,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,ridge,53,4.03399725474912,4.181434907304053
+60,sine_300-600psi_30s_period.csv,sine_transfer,all,random_forest,53,1.7588205261007703,1.9083856270496493
+60,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,random_forest,53,1.7588205261007703,1.9083856270496493
+60,sine_300-600psi_30s_period.csv,sine_transfer,all,gradient_boosting,53,1.6822300831552761,1.839610409153576
+60,sine_300-600psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,53,1.6822300831552761,1.839610409153576
+60,sine_350-550psi_30s_period.csv,sine_transfer,all,persistence,23,0.4119565217391305,0.48983053857608666
+60,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,persistence,23,0.4119565217391305,0.48983053857608666
+60,sine_350-550psi_30s_period.csv,sine_transfer,all,linear,23,4.249572670247796,4.328840795739557
+60,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,linear,23,4.249572670247796,4.328840795739557
+60,sine_350-550psi_30s_period.csv,sine_transfer,all,ridge,23,4.246542358722306,4.325703130236768
+60,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,ridge,23,4.246542358722306,4.325703130236768
+60,sine_350-550psi_30s_period.csv,sine_transfer,all,random_forest,23,2.0012818621870956,2.085070298625731
+60,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,random_forest,23,2.0012818621870956,2.085070298625731
+60,sine_350-550psi_30s_period.csv,sine_transfer,all,gradient_boosting,23,1.8701878933040827,1.9631070588038448
+60,sine_350-550psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,23,1.8701878933040827,1.9631070588038448
+60,sine_600-900psi_60s_period.csv,sine_transfer,all,persistence,118,0.3310254237288135,0.423689914994205
+60,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,118,0.3310254237288135,0.423689914994205
+60,sine_600-900psi_60s_period.csv,sine_transfer,all,linear,118,1.2412489342204434,1.4605681732898688
+60,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,linear,118,1.2412489342204434,1.4605681732898688
+60,sine_600-900psi_60s_period.csv,sine_transfer,all,ridge,118,1.2406136727165074,1.4595569950167064
+60,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,118,1.2406136727165074,1.4595569950167064
+60,sine_600-900psi_60s_period.csv,sine_transfer,all,random_forest,118,0.667590528018808,0.7987472778923252
+60,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,118,0.667590528018808,0.7987472778923252
+60,sine_600-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,118,0.6859863153086283,0.7997687949318056
+60,sine_600-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,118,0.6859863153086283,0.7997687949318056
+60,sine_600-900psi_10s_period.csv,sine_transfer,all,persistence,7,1.1917142857142855,1.4282359749005065
+60,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,7,1.1917142857142855,1.4282359749005065
+60,sine_600-900psi_10s_period.csv,sine_transfer,all,linear,7,0.7037289595095894,0.8892329408261908
+60,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,linear,7,0.7037289595095894,0.8892329408261908
+60,sine_600-900psi_10s_period.csv,sine_transfer,all,ridge,7,0.7033929772470433,0.8885974054439428
+60,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,7,0.7033929772470433,0.8885974054439428
+60,sine_600-900psi_10s_period.csv,sine_transfer,all,random_forest,7,0.9122661221776548,1.098966694353247
+60,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,7,0.9122661221776548,1.098966694353247
+60,sine_600-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,7,0.86527421344785,1.0451600628881974
+60,sine_600-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,7,0.86527421344785,1.0451600628881974
+60,sine_500-900psi_10s_period.csv,sine_transfer,all,persistence,7,1.8132857142857142,2.002115488320149
+60,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,persistence,7,1.8132857142857142,2.002115488320149
+60,sine_500-900psi_10s_period.csv,sine_transfer,all,linear,7,1.319134463298699,1.7205274861574056
+60,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,linear,7,1.319134463298699,1.7205274861574056
+60,sine_500-900psi_10s_period.csv,sine_transfer,all,ridge,7,1.3170046692336754,1.7197149660133018
+60,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,ridge,7,1.3170046692336754,1.7197149660133018
+60,sine_500-900psi_10s_period.csv,sine_transfer,all,random_forest,7,1.4442221847921661,1.7184123438900532
+60,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,random_forest,7,1.4442221847921661,1.7184123438900532
+60,sine_500-900psi_10s_period.csv,sine_transfer,all,gradient_boosting,7,1.5533345354686308,1.7770298542777991
+60,sine_500-900psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,7,1.5533345354686308,1.7770298542777991
+60,sine_700-900psi_20s_period.csv,sine_transfer,all,persistence,23,0.679695652173913,0.7318871081870719
+60,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,persistence,23,0.679695652173913,0.7318871081870719
+60,sine_700-900psi_20s_period.csv,sine_transfer,all,linear,23,0.7053066323045202,0.785574187277663
+60,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,linear,23,0.7053066323045202,0.785574187277663
+60,sine_700-900psi_20s_period.csv,sine_transfer,all,ridge,23,0.7047738917234719,0.7849975913019273
+60,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,ridge,23,0.7047738917234719,0.7849975913019273
+60,sine_700-900psi_20s_period.csv,sine_transfer,all,random_forest,23,0.7797008048197875,0.853817867570721
+60,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,random_forest,23,0.7797008048197875,0.853817867570721
+60,sine_700-900psi_20s_period.csv,sine_transfer,all,gradient_boosting,23,0.7101797432097117,0.7865090598630953
+60,sine_700-900psi_20s_period.csv,sine_transfer,sinusoid,gradient_boosting,23,0.7101797432097117,0.7865090598630953
+60,sine_500-900psi_60s_period.csv,sine_transfer,all,persistence,118,0.412135593220339,0.51700731070463
+60,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,persistence,118,0.412135593220339,0.51700731070463
+60,sine_500-900psi_60s_period.csv,sine_transfer,all,linear,118,1.753031382466454,2.1121301564550237
+60,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,linear,118,1.753031382466454,2.1121301564550237
+60,sine_500-900psi_60s_period.csv,sine_transfer,all,ridge,118,1.7521786793993357,2.110893877513229
+60,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,ridge,118,1.7521786793993357,2.110893877513229
+60,sine_500-900psi_60s_period.csv,sine_transfer,all,random_forest,118,0.9025893851857261,1.0857058975036673
+60,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,random_forest,118,0.9025893851857261,1.0857058975036673
+60,sine_500-900psi_60s_period.csv,sine_transfer,all,gradient_boosting,118,0.9157397343659751,1.0949017206430272
+60,sine_500-900psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,118,0.9157397343659751,1.0949017206430272
+60,sine_700-900psi_30s_period.csv,sine_transfer,all,persistence,53,0.39486792452830183,0.4433418119962868
+60,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,persistence,53,0.39486792452830183,0.4433418119962868
+60,sine_700-900psi_30s_period.csv,sine_transfer,all,linear,53,0.7707438516783319,0.8683399303906201
+60,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,linear,53,0.7707438516783319,0.8683399303906201
+60,sine_700-900psi_30s_period.csv,sine_transfer,all,ridge,53,0.7706195386366426,0.8681137330059928
+60,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,ridge,53,0.7706195386366426,0.8681137330059928
+60,sine_700-900psi_30s_period.csv,sine_transfer,all,random_forest,53,0.7433604223590082,0.825058986351029
+60,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,random_forest,53,0.7433604223590082,0.825058986351029
+60,sine_700-900psi_30s_period.csv,sine_transfer,all,gradient_boosting,53,0.7424494170261401,0.8326789503767964
+60,sine_700-900psi_30s_period.csv,sine_transfer,sinusoid,gradient_boosting,53,0.7424494170261401,0.8326789503767964
+60,sine_250-650psi_60s_period.csv,sine_transfer,all,persistence,121,0.3005371900826446,0.3906205594788929
+60,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,persistence,121,0.3005371900826446,0.3906205594788929
+60,sine_250-650psi_60s_period.csv,sine_transfer,all,linear,121,4.019572454875076,4.242554640163246
+60,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,linear,121,4.019572454875076,4.242554640163246
+60,sine_250-650psi_60s_period.csv,sine_transfer,all,ridge,121,4.016055092661833,4.238688328112043
+60,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,ridge,121,4.016055092661833,4.238688328112043
+60,sine_250-650psi_60s_period.csv,sine_transfer,all,random_forest,121,1.725185101124377,1.9124868696195385
+60,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,random_forest,121,1.725185101124377,1.9124868696195385
+60,sine_250-650psi_60s_period.csv,sine_transfer,all,gradient_boosting,121,1.6599289712723344,1.848376816635688
+60,sine_250-650psi_60s_period.csv,sine_transfer,sinusoid,gradient_boosting,121,1.6599289712723344,1.848376816635688
+60,sine_250-650psi_10s_period.csv,sine_transfer,all,persistence,6,1.0095,1.2842218785448773
+60,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,persistence,6,1.0095,1.2842218785448773
+60,sine_250-650psi_10s_period.csv,sine_transfer,all,linear,6,4.1511005657821824,4.207313771726035
+60,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,linear,6,4.1511005657821824,4.207313771726035
+60,sine_250-650psi_10s_period.csv,sine_transfer,all,ridge,6,4.148712003925012,4.205226845143831
+60,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,ridge,6,4.148712003925012,4.205226845143831
+60,sine_250-650psi_10s_period.csv,sine_transfer,all,random_forest,6,1.7499307130030424,1.9494048534355812
+60,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,random_forest,6,1.7499307130030424,1.9494048534355812
+60,sine_250-650psi_10s_period.csv,sine_transfer,all,gradient_boosting,6,1.7221135815691426,1.9262633198014578
+60,sine_250-650psi_10s_period.csv,sine_transfer,sinusoid,gradient_boosting,6,1.7221135815691426,1.9262633198014578

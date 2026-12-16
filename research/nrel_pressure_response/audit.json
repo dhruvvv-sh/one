@@ -1,0 +1,82 @@
+{
+  "archive_sha256": "2076115b43026d4c9ecb461b59459ad95b4fb1412557a132ca98a6414a020924",
+  "sklearn_version": "1.9.0",
+  "audit": [
+    {
+      "file": "ramp_dp_100.csv",
+      "split": "train",
+      "rows": 42296,
+      "eligible_origins": 2104,
+      "missing_required_rows": 0,
+      "min_pressure_psi": 788.452,
+      "max_pressure_psi": 911.94,
+      "ramp_durations": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        30,
+        60
+      ]
+    },
+    {
+      "file": "ramp_dp_200.csv",
+      "split": "train",
+      "rows": 42721,
+      "eligible_origins": 2126,
+      "missing_required_rows": 0,
+      "min_pressure_psi": 688.006,
+      "max_pressure_psi": 911.954,
+      "ramp_durations": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        30,
+        60
+      ]
+    },
+    {
+      "file": "ramp_dp_300.csv",
+      "split": "validation",
+      "rows": 42444,
+      "eligible_origins": 2113,
+      "missing_required_rows": 0,
+      "min_pressure_psi": 588.065,
+      "max_pressure_psi": 911.879,
+      "ramp_durations": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        30,
+        60
+      ]
+    },
+    {
+      "file": "ramp_dp_400.csv",
+      "split": "test",
+      "rows": 42377,
+      "eligible_origins": 2108,
+      "missing_required_rows": 0,
+      "min_pressure_psi": 488.079,
+      "max_pressure_psi": 911.954,
+      "ramp_durations": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        30,
+        60
+      ]
+    }
+  ],
+  "steady_rows": 6005,
+  "steady_finite_rows": 6005,
+  "steady_linear_slope": 0.007318748430499083,
+  "steady_linear_intercept": -3.1685584228802286
+}

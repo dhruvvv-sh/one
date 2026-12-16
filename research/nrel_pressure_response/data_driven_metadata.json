@@ -1,0 +1,50 @@
+{
+  "archive_sha256": "2076115b43026d4c9ecb461b59459ad95b4fb1412557a132ca98a6414a020924",
+  "sklearn": "1.9.0",
+  "horizons_s": [
+    5,
+    10,
+    30,
+    60
+  ],
+  "sampling_origin_rows": 20,
+  "features": [
+    "Permeate 1 Flowrate (L/min)",
+    "Feed Pressure (psi)",
+    "Feed Flowrate (L/min)",
+    "Feed Conductivity (mS/cm)",
+    "Feed Temperature (C)",
+    "Reject Pressure (psi)"
+  ],
+  "splits": {
+    "ramp_dp_300.csv": "ramp_holdout",
+    "ramp_dp_100.csv": "train",
+    "ramp_dp_200.csv": "train",
+    "ramp_dp_400.csv": "ramp_holdout",
+    "sine_500-900psi_20s_period.csv": "sine_transfer",
+    "sine_700-900psi_10s_period.csv": "sine_transfer",
+    "sine_700-900psi_60s_period.csv": "sine_transfer",
+    "sine_250-650psi_30s_period.csv": "sine_transfer",
+    "sine_250-650psi_20s_period.csv": "sine_transfer",
+    "sine_500-900psi_30s_period.csv": "sine_transfer",
+    "sine_300-600psi_10s_period.csv": "sine_transfer",
+    "sine_300-600psi_60s_period.csv": "sine_transfer",
+    "sine_350-550psi_60s_period.csv": "sine_transfer",
+    "sine_600-900psi_30s_period.csv": "sine_transfer",
+    "sine_600-900psi_20s_period.csv": "sine_transfer",
+    "sine_300-600psi_20s_period.csv": "sine_transfer",
+    "sine_550-900psi_10s_period.csv": "sine_transfer",
+    "sine_300-600psi_30s_period.csv": "sine_transfer",
+    "sine_350-550psi_30s_period.csv": "sine_transfer",
+    "sine_600-900psi_60s_period.csv": "sine_transfer",
+    "sine_600-900psi_10s_period.csv": "sine_transfer",
+    "sine_500-900psi_10s_period.csv": "sine_transfer",
+    "sine_700-900psi_20s_period.csv": "sine_transfer",
+    "sine_500-900psi_60s_period.csv": "sine_transfer",
+    "sine_700-900psi_30s_period.csv": "sine_transfer",
+    "sine_250-650psi_60s_period.csv": "sine_transfer",
+    "sine_250-650psi_10s_period.csv": "sine_transfer"
+  },
+  "random_seed": 42,
+  "ridge_alpha": 10.0
+}

@@ -1,0 +1,51 @@
+split,file,origin_phase,model,n,mae_l_min,rmse_l_min
+validation,ramp_dp_300.csv,all,persistence,2113,0.3767955513487932,0.70384340015738
+validation,ramp_dp_300.csv,all,steady_pressure_proxy,2113,0.7081819732614026,0.8877751363587668
+validation,ramp_dp_300.csv,all,linear,2113,0.45169922711133376,0.6829209995042917
+validation,ramp_dp_300.csv,all,random_forest,2113,0.4987664780519739,0.6811199099890286
+validation,ramp_dp_300.csv,all,gradient_boosting,2113,0.5119872577567415,0.6992225361773959
+validation,ramp_dp_300.csv,High Hold,persistence,848,0.33643867924528303,0.7047634488733964
+validation,ramp_dp_300.csv,High Hold,steady_pressure_proxy,848,0.6639402703183248,0.7456851251450213
+validation,ramp_dp_300.csv,High Hold,linear,848,0.3282667503506609,0.6608223086561725
+validation,ramp_dp_300.csv,High Hold,random_forest,848,0.3632298281552618,0.65195794391651
+validation,ramp_dp_300.csv,High Hold,gradient_boosting,848,0.3606030530926927,0.6604363264670879
+validation,ramp_dp_300.csv,Low Hold,persistence,849,0.310263839811543,0.6885695590798374
+validation,ramp_dp_300.csv,Low Hold,steady_pressure_proxy,849,0.7238075927674469,0.9681483711470301
+validation,ramp_dp_300.csv,Low Hold,linear,849,0.4813652170986902,0.6577473450194388
+validation,ramp_dp_300.csv,Low Hold,random_forest,849,0.5956110009396648,0.7011960241861881
+validation,ramp_dp_300.csv,Low Hold,gradient_boosting,849,0.6165065382272349,0.7184982949017252
+validation,ramp_dp_300.csv,Ramp Down,persistence,204,0.5771176470588235,0.707101977003567
+validation,ramp_dp_300.csv,Ramp Down,steady_pressure_proxy,204,0.3017076251835304,0.4409394352500204
+validation,ramp_dp_300.csv,Ramp Down,linear,204,0.751821531166083,0.8488725687002228
+validation,ramp_dp_300.csv,Ramp Down,random_forest,204,0.6645306115192774,0.7479036242755461
+validation,ramp_dp_300.csv,Ramp Down,gradient_boosting,204,0.701668656627245,0.791614174310488
+validation,ramp_dp_300.csv,Ramp Up,persistence,212,0.6119009433962265,0.7556174315288053
+validation,ramp_dp_300.csv,Ramp Up,steady_pressure_proxy,212,1.2137082946905742,1.3001849903296145
+validation,ramp_dp_300.csv,Ramp Up,linear,212,0.5378283061991466,0.6897153661238767
+validation,ramp_dp_300.csv,Ramp Up,random_forest,212,0.49356928915307113,0.6453323352304998
+validation,ramp_dp_300.csv,Ramp Up,gradient_boosting,212,0.5164303288231639,0.676663616150957
+test,ramp_dp_400.csv,all,persistence,2108,0.47821774193548383,0.9179230027591134
+test,ramp_dp_400.csv,all,steady_pressure_proxy,2108,0.7387551592440729,1.0437414334122854
+test,ramp_dp_400.csv,all,linear,2108,0.5895865913153162,0.8966774237680932
+test,ramp_dp_400.csv,all,random_forest,2108,0.8634568917488262,1.0872578007645899
+test,ramp_dp_400.csv,all,gradient_boosting,2108,0.8607145483233427,1.0942782630958325
+test,ramp_dp_400.csv,High Hold,persistence,834,0.39795443645083933,0.8703389703221331
+test,ramp_dp_400.csv,High Hold,steady_pressure_proxy,834,0.665095386581923,0.8505279670218321
+test,ramp_dp_400.csv,High Hold,linear,834,0.38985588785696546,0.8243144886932685
+test,ramp_dp_400.csv,High Hold,random_forest,834,0.43340401563020736,0.8207549675512166
+test,ramp_dp_400.csv,High Hold,gradient_boosting,834,0.41974729680218636,0.8280411227218099
+test,ramp_dp_400.csv,Low Hold,persistence,835,0.3962203592814371,0.924051859757318
+test,ramp_dp_400.csv,Low Hold,steady_pressure_proxy,835,0.7300204709835704,1.1483859321818473
+test,ramp_dp_400.csv,Low Hold,linear,835,0.63898385619511,0.8710665577239938
+test,ramp_dp_400.csv,Low Hold,random_forest,835,1.2786544245565457,1.31351688960589
+test,ramp_dp_400.csv,Low Hold,gradient_boosting,835,1.2798126477049796,1.3181678380027724
+test,ramp_dp_400.csv,Ramp Down,persistence,220,0.7778318181818181,0.9706594782555172
+test,ramp_dp_400.csv,Ramp Down,steady_pressure_proxy,220,0.6465755185846694,0.7865658462776328
+test,ramp_dp_400.csv,Ramp Down,linear,220,1.0219655665769902,1.1675512562631951
+test,ramp_dp_400.csv,Ramp Down,random_forest,220,1.150434301150963,1.2521064041937695
+test,ramp_dp_400.csv,Ramp Down,gradient_boosting,220,1.1376048033802344,1.2463400548217884
+test,ramp_dp_400.csv,Ramp Up,persistence,219,0.7955342465753423,1.011701085675997
+test,ramp_dp_400.csv,Ramp Up,steady_pressure_proxy,219,1.1451717621793291,1.4427153212783412
+test,ramp_dp_400.csv,Ramp Up,linear,219,0.727510408448048,0.9429793955191146
+test,ramp_dp_400.csv,Ramp Up,random_forest,219,0.6298456073653209,0.8124519629556175
+test,ramp_dp_400.csv,Ramp Up,gradient_boosting,219,0.6639287888368658,0.8541386510576698
